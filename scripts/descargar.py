@@ -3,6 +3,7 @@ las limpia y les añade el barrio y el distrito al que pertenecen (cruce por coo
 Genera en data/ un CSV por tabla, listos para cargarlos en Databricks."""
 import io
 import os
+import time
 import urllib.request
 
 import ftfy
@@ -16,10 +17,18 @@ os.makedirs(OUT, exist_ok=True)
 a_wgs84 = Transformer.from_crs(25830, 4326, always_xy=True)
 
 
-def bajar(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (UAX practica)"})
-    with urllib.request.urlopen(req, timeout=300) as r:
-        return r.read()
+def bajar(url, intentos=5):
+    """Descarga con reintentos: el portal a veces responde 503 de forma puntual."""
+    for i in range(intentos):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (UAX practica)"})
+            with urllib.request.urlopen(req, timeout=300) as r:
+                return r.read()
+        except Exception as e:
+            if i == intentos - 1:
+                raise
+            print(f"  reintento {i + 1} ({e}) {url}")
+            time.sleep(30 * (i + 1))
 
 
 def csv(url, **kw):
