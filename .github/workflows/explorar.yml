@@ -1,0 +1,13 @@
+name: Explorar portal
+on:
+  workflow_dispatch:
+    inputs:
+      consultas:
+        description: "Consultas separadas por ;"
+        required: true
+jobs:
+  explorar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/explorar.py "${{ inputs.consultas }}"
