@@ -18,5 +18,16 @@ def buscar(q, rows=8):
                     txt = get(r["url"], 3000).decode("latin-1", "replace")
                     for l in txt.splitlines()[:3]: print("       |", l[:400])
                 except Exception as e: print("       ! ", e)
+def mostrar(nombre):
+    p = json.loads(get(API + "package_show?id=" + nombre))["result"]
+    print(f"\n== {p['title']}  [{p['name']}]  mod={p['metadata_modified'][:10]}")
+    for r in p["resources"]:
+        if (r.get("format") or "").upper() == "CSV":
+            print("   - CSV", r["url"])
+            txt = get(r["url"], 1500).decode("latin-1", "replace")
+            for l in txt.splitlines()[:2]: print("       |", l[:300])
 for q in sys.argv[1].split(";") if len(sys.argv) > 1 else []:
-    buscar(q)
+    try:
+        mostrar(q[5:]) if q.startswith("show:") else buscar(q)
+    except Exception as e:
+        print("!!", q, e)
