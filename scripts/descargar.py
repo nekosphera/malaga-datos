@@ -162,6 +162,8 @@ for tipo, (url, c_id, c_nom, c_dir, c_geo) in fuentes.items():
     c_nom = c_nom or cols.get("NOMBRE") or cols.get("TOOLTIP")
     c_dir = c_dir if c_dir in e.columns else cols.get("DIRECCION")
     c_geo = c_geo or next(c for c in e.columns if e[c].astype(str).str.startswith("POINT").any())
+    # Fuera los elementos sin identificador (en desfibriladores son los de los autobuses, que se mueven)
+    e = e[e[c_id].notna() & e[c_geo].notna()]
     pt = shapely.from_wkt(e[c_geo])
     x, y = shapely.get_x(pt), shapely.get_y(pt)
     lon, lat = lonlat(pd.Series(x), pd.Series(y))
