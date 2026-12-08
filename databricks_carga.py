@@ -35,7 +35,8 @@ ddl = {
         distrito_id INT NOT NULL, nombre STRING, superficie_km2 DOUBLE,
         CONSTRAINT pk_distritos PRIMARY KEY (distrito_id)""",
     "barrios": f"""
-        barrio_id INT NOT NULL, nombre STRING, distrito_id INT, superficie_km2 DOUBLE, geometria_wkt STRING,
+        barrio_id INT NOT NULL, nombre STRING, distrito_id INT, superficie_km2 DOUBLE,
+        centro_longitud DOUBLE, centro_latitud DOUBLE, geometria_wkt STRING,
         CONSTRAINT pk_barrios PRIMARY KEY (barrio_id),
         CONSTRAINT fk_barrios_distrito FOREIGN KEY (distrito_id) REFERENCES {E}.distritos""",
     "poblacion_barrio": f"""
@@ -57,6 +58,14 @@ ddl = {
 }
 for tabla, cols in ddl.items():          # en este orden: primero las tablas a las que otras apuntan
     spark.sql(f"CREATE TABLE IF NOT EXISTS {E}.{tabla} ({cols})")
+
+# Si una versión nueva del repositorio trae columnas nuevas, se añaden a la tabla existente
+for tabla in ddl:
+    actuales = {c.name for c in spark.table(f"{E}.{tabla}").schema}
+    nuevas = [c for c in pd.read_csv(f"{repo}/data/{tabla}.csv", nrows=0).columns if c not in actuales]
+    if nuevas:
+        spark.sql(f"ALTER TABLE {E}.{tabla} ADD COLUMNS ({', '.join(c + ' DOUBLE' for c in nuevas)})")
+        print(f"{tabla}: columnas añadidas {nuevas}")
 
 # COMMAND ----------
 # 2. Carga de datos
@@ -91,7 +100,7 @@ display(spark.createDataFrame(resumen, "tabla string, modo string, filas long"))
 # 3. Vista con indicadores por barrio (usa todas las relaciones)
 spark.sql(f"""
 CREATE OR REPLACE VIEW {E}.indicadores_barrio AS
-SELECT b.barrio_id, b.nombre AS barrio, d.nombre AS distrito,
+SELECT b.barrio_id, b.nombre AS barrio, d.nombre AS distrito, b.centro_longitud, b.centro_latitud,
        p.habitantes,
        i.incidencias,
        round(1000 * i.incidencias / p.habitantes, 1)             AS incidencias_por_1000_hab,

@@ -36,6 +36,11 @@ def guardar(df, nombre):
     print(f"{nombre}: {len(df)} filas")
 
 
+def lonlat(x, y):
+    lon, lat = a_wgs84.transform(pd.to_numeric(x, errors="coerce").values, pd.to_numeric(y, errors="coerce").values)
+    return pd.Series(lon).round(6), pd.Series(lat).round(6)
+
+
 # ---------- 1. Distritos ----------
 d = csv(R + "urbanismoEInfraestructura/planimetria/callejero/da_cartografiaDistritoMunicipal-25830.csv")
 d["geom"] = shapely.from_wkt(d.SDOAREA)
@@ -62,6 +67,10 @@ barrios = pd.DataFrame({
     "nombre": texto(b.NOMBARRIO),
     "distrito_id": [distrito_de(shapely.point_on_surface(g)) for g in b.geom],
     "superficie_km2": (shapely.area(b.geom) / 1e6).round(3),
+    "centro_longitud": lonlat(pd.Series(shapely.get_x(shapely.point_on_surface(b.geom.values))),
+                              pd.Series(shapely.get_y(shapely.point_on_surface(b.geom.values))))[0].values,
+    "centro_latitud": lonlat(pd.Series(shapely.get_x(shapely.point_on_surface(b.geom.values))),
+                             pd.Series(shapely.get_y(shapely.point_on_surface(b.geom.values))))[1].values,
 }).merge(b4326.rename(columns={"NUMBARRIO": "barrio_id", "SDOAREA": "geometria_wkt"})
          .assign(barrio_id=lambda x: x.barrio_id.astype(int)), on="barrio_id", how="left")
 barrios = barrios.drop_duplicates("barrio_id").sort_values("barrio_id")
@@ -79,11 +88,6 @@ def ubicar(x, y):
     res = pd.Series([None] * len(pts), dtype="Int64")
     res.iloc[idx_pt] = b.NUMBARRIO.iloc[idx_b].astype(int).values
     return res
-
-
-def lonlat(x, y):
-    lon, lat = a_wgs84.transform(pd.to_numeric(x, errors="coerce").values, pd.to_numeric(y, errors="coerce").values)
-    return pd.Series(lon).round(6), pd.Series(lat).round(6)
 
 
 # ---------- 3. Población por barrio (padrón 2021: una fila por persona) ----------

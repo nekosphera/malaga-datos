@@ -6,7 +6,7 @@ descargadas por GitHub cada día y relacionadas en Unity Catalog a través del *
 | Fichero (`data/`) | Fuente del portal | Contenido |
 |---|---|---|
 | `distritos.csv` | Sistema de Información Cartográfica · Distrito municipal | 11 distritos |
-| `barrios.csv` | Sistema de Información Cartográfica · Barrio | Barrios con su distrito (calculado por posición) y su polígono (WKT, EPSG:4326) |
+| `barrios.csv` | Sistema de Información Cartográfica · Barrio | Barrios con su distrito (calculado por posición), un punto central (para mapas) y su polígono (WKT, EPSG:4326) |
 | `poblacion_barrio.csv` | Padrón de habitantes por barrios 2021 | Habitantes, sexo, edad y extranjeros por barrio (último padrón publicado por barrios) |
 | `incidencias.csv` | Incidencias resueltas en la vía pública 2025 y 2026 (GECOR y Málaga Funciona) | Cada incidencia con su barrio (calculado por coordenadas) |
 | `equipamientos.csv` | Desfibriladores, centros deportivos, sedes wifi y parques caninos | Cada equipamiento con su barrio (calculado por coordenadas) |
