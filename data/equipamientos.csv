@@ -1,0 +1,636 @@
+equipamiento_id,tipo,nombre,direccion,longitud,latitud,barrio_id
+desfibrilador_14284,desfibrilador,BIBLIOTECA MIGUEL DE CERVANTES,"CALLE JUAN FERNÁNDEZ SÚRIA, 2",-4.438773,36.721933,160
+desfibrilador_7092,desfibrilador,Panadería Salvador Echevarría del Palo (Entrada),"AVENIDA DE JUAN SEBASTIÁN ELCANO, 164",-4.363148,36.721404,21
+desfibrilador_10568,desfibrilador,"EDUCACION CE San Estanislao de Kostka (Junto a los campos deportivos, detrás de la cocina)","AVENIDA DE JUAN SEBASTIÁN ELCANO, 185",-4.361085,36.722033,16
+desfibrilador_3638,desfibrilador,Parking Plaza de la Marina. Exterior Cabina,"PLAZA DE LA MARINA, 6",-4.420187,36.717589,72
+desfibrilador_3636,desfibrilador,Parking Alcazaba (Oficinas SMASSA) Recepción/Información,"PLAZA DE JESÚS ""EL RICO"", 2",-4.416346,36.722664,58
+desfibrilador_14286,desfibrilador,PARKING ALCAZABA,"PLAZA DE JESÚS ""EL RICO"", 2",-4.416424,36.722631,58
+desfibrilador_3645,desfibrilador,CULTURA Castillo Gibralfaro (Recepción),"CAMINO GIBRALFARO, 11",-4.410146,36.723341,62
+desfibrilador_4082,desfibrilador,EMPRESA Club Mediterráneo. Tienda.,"PASEO DE LA FAROLA, 18",-4.414339,36.714145,64
+desfibrilador_11615,desfibrilador,OFICINA TURISMO (Dentro de la oficina),"PLAZA DE LA MARINA, 11",-4.420584,36.717378,72
+desfibrilador_6742,desfibrilador,"EMPRESA Muelle Uno  (puesto permanente de Seguridad, Junto entrada Pompidou)","PASEO DE LA FAROLA, 4",-4.412736,36.718713,71
+desfibrilador_6743,desfibrilador,EMPRESA Muelle Uno Parking de La Farola  (Garita de Control).,"PASEO DE LA FAROLA, 4",-4.41287,36.719153,71
+desfibrilador_13044,desfibrilador,"CLINICA DENTAL CROOKE Y LAGUNA,SL","PASEO DE LA FAROLA, 1",-4.412024,36.719393,64
+desfibrilador_3701,desfibrilador,"BIBLIOTECA ""Damaso Alonso"" (sala de adulto)","CALLE ALCALDE NICOLÁS MAROTO, 18",-4.417409,36.749143,97
+desfibrilador_8427,desfibrilador,"EMPRESA VALS SPORT C. JARDIN, vitrina al lado de recepción","AVENIDA DE JACINTO BENAVENTE, 14",-4.424177,36.751069,86
+desfibrilador_7224,desfibrilador,EMPRESA EMASA (Hall),"PLAZA DEL GENERAL TORRIJOS, 2",-4.411628,36.720628,64
+desfibrilador_80464,desfibrilador,HOPSITAL NOBLE (CENTESIMAL),"PLAZA DEL GENERAL TORRIJOS, 2",-4.4119,36.720422,64
+desfibrilador_13744,desfibrilador,BIBLIOTECA JORGE GUILLEN (CONVENTO DE SAN ANDRES),"CALLE ESLAVA, 8",-4.429811,36.713098,153
+desfibrilador_7866,desfibrilador,"TOTEM (Plaza de la Marina,5)","PLAZA DE LA MARINA, 5",-4.419854,36.717338,71
+desfibrilador_9053,desfibrilador,CP COLEGIO DE ABOGADOS DE MÁLAGA (a la derecha de entrada principal del edificio),"PASEO DE LA FAROLA, 13",-4.413092,36.71625,64
+desfibrilador_8309,desfibrilador,"EMPRESA EMASA. Depósito de Olletas (Entrada de vestuarios, acceso restringido)","CAMINO COLMENAR, 46",-4.415544,36.735917,80
+desfibrilador_7089,desfibrilador,Panadería Salvador Cristo de la Epidemia (Entrada),"CALLE CRISTO DE LA EPIDEMIA, 94",-4.415396,36.732696,76
+desfibrilador_12464,desfibrilador,"TOTEM ( C/ Cristo de la Epidemia, 78)","CALLE CRISTO DE LA EPIDEMIA, 78",-4.41519,36.731562,76
+desfibrilador_4243,desfibrilador,CENTRO DE SALUD La Luz (consulta 6),"AVENIDA DE BONAIRE, 9",-4.455961,36.695231,193
+desfibrilador_10116,desfibrilador,ADMÓN CIUDAD DE LA JUSTICIA DE MALAGA (Pasillo público IML clinica junto a sala GESELL),"CALLE FISCAL LUIS PORTERO GARCÍA, 6",-4.461105,36.715578,227
+desfibrilador_10117,desfibrilador,ADMÓN CIUDAD DE LA JUSTICIA DE MÁLAGA (Junto a información planta baja),"CALLE FISCAL LUIS PORTERO GARCÍA, 6",-4.461079,36.715476,227
+desfibrilador_10118,desfibrilador,ADMÓN CIUDAD DE LA JUSTICIA DE MÁLAGA (Pasillo público planta tercera zona escalera nº2),"CALLE FISCAL LUIS PORTERO GARCÍA, 6",-4.461342,36.715588,227
+desfibrilador_10119,desfibrilador,ADMÓN  CIUDAD DE LA JUSTICIA DE MÁLAGA (Pasillo sala de vistas público planta baja),"CALLE FISCAL LUIS PORTERO GARCÍA, 6",-4.461023,36.715439,227
+desfibrilador_10120,desfibrilador,ADMÓN CIUDAD DE LA JUSTICIA (Pasillo público sala de vistas PLANTA SS),"CALLE FISCAL LUIS PORTERO GARCÍA, 6",-4.461282,36.71576,227
+desfibrilador_12064,desfibrilador,EDUCACION IES Ciudad de Melilla (frenta a la sala de profesores),"CALLE MANUEL ASSIEGO CODES, 52",-4.442403,36.697804,165
+desfibrilador_3964,desfibrilador,CULTURA La Térmica (Conserjería),"AVENIDA DE LOS GUINDOS, 48",-4.445148,36.690049,191
+desfibrilador_3921,desfibrilador,EDUCACIÓN CE Diocesana Virgen del Carmen (Hall entrada junto conserjería),"CALLE LAS NAVAS, 13",-4.43623,36.702307,159
+desfibrilador_9804,desfibrilador,EMPRESA Mutua Universal (Entrada),"CALLE MARISMA, 29",-4.470673,36.712208,206
+desfibrilador_14125,desfibrilador,METRO. Estación Guadalmedina,"CALLE ARMENGUAL DE LA MOTA, 2",-4.429083,36.717325,340
+desfibrilador_78291,desfibrilador,EMPRESA CDAD PROP EDIF EL ZEJEL,"CALLE ORSON WELLES, 26",-4.462672,36.722317,239
+desfibrilador_3753,desfibrilador,Centro Innosocial Málaga ODS (Entrada a la izquierda),"CALLE MURO DE SAN JULIÁN, 33",-4.42077,36.723974,70
+desfibrilador_3666,desfibrilador,Policia Local Carretera Cadiz. (Recepción a la izquierda),"CALLE MANUEL VARGAS, 9",-4.447997,36.701057,170
+desfibrilador_3758,desfibrilador,"TOTEM (Marqués de Larios, 1)","CALLE MARQUÉS DE LARIOS, 1",-4.421761,36.720411,70
+desfibrilador_80855,desfibrilador,"TOTEM - C/ Larios, 20","CALLE MARQUÉS DE LARIOS, 1",-4.421493,36.71834,70
+desfibrilador_3625,desfibrilador,Centro Servicios Sociales Teatinos (entrada),"CALLE JUAN DE ROBLES, 38",-4.467446,36.720911,239
+desfibrilador_10366,desfibrilador,Estación de Autobuses Málaga,"CALLE EGUILUZ, 4",-4.434644,36.713031,134
+desfibrilador_6665,desfibrilador,TOTEM (Calle Armengual de la Mota nº1),"CALLE ARMENGUAL DE LA MOTA, 1",-4.429946,36.717231,133
+desfibrilador_74515,desfibrilador,TOTEM (Paseo Cerrado de Calderon),"PASEO CERRADO DE CALDERÓN, 16",-4.38151,36.725425,35
+desfibrilador_8310,desfibrilador,"EMPRESA EMASA Atabal (zona baja central, armario enfrente vigilante)","CALLE JULIO VERNE, 2",-4.466872,36.730349,266
+desfibrilador_3751,desfibrilador,CULTURA Teatro Echegaray (vestibulo),"CALLE ECHEGARAY, 6",-4.419166,36.721348,70
+desfibrilador_3767,desfibrilador,Policía Local Bailén Miraflores. (Entrada a la derecha),"CALLE GASPAR NÚÑEZ DE ARCE, 2",-4.447577,36.734151,273
+desfibrilador_8457,desfibrilador,"CULTURA Skate Park ""Rubén Alcántara"" (Recepción)","CALLE LA ARGENTINITA, 12",-4.446879,36.726254,124
+desfibrilador_3183,desfibrilador,"BIBLIOTECA ""Manuel Altolaguirre"" Los Tilos (Planta baja junto mostrador inf.)","CALLE CALATRAVA, 6",-4.437754,36.71354,134
+desfibrilador_74085,desfibrilador,EDUCACION CEIP LUIS DE GÓNGORA,"CALLE GÓNGORA, 11",-4.429974,36.709154,157
+desfibrilador_80458,desfibrilador,CEIIP LUIS DE GONGÓRA (CENTESIMAL),"CALLE GÓNGORA, 11",-4.429974,36.709154,157
+desfibrilador_80045,desfibrilador,TOTEM ALCALDE NICOLÁS,"CALLE ALCALDE NICOLÁS MAROTO, 1",-4.418801,36.749126,96
+desfibrilador_11544,desfibrilador,OMAC- CIUDAD JARDIN (RECEPCION),"CALLE ALCALDE NICOLÁS MAROTO, 3",-4.417824,36.749025,97
+desfibrilador_8884,desfibrilador,CP Colegio de Médicos (Pasillo cafetería),"CALLE CURTIDORES, 1",-4.451944,36.704548,146
+desfibrilador_8885,desfibrilador,CP Colegio de Médicos de la provincia de Málaga (Hall Planta Arriba),"CALLE CURTIDORES, 1",-4.451785,36.704305,146
+desfibrilador_80432,desfibrilador,CEIP BENITO PÉREZ GALDÓS (CENTESIMAL),"CALLE JOSÉ DÍAZ-OLIVA, 3",-4.421214,36.753919,100
+desfibrilador_80434,desfibrilador,CEIP MIRAFLORES DE LOS ÁNGELES (CENTESIMAL),"AVENIDA DE MIRAFLORES DE LOS ÁNGELES, 6",-4.442493,36.729876,115
+desfibrilador_80541,desfibrilador,CENTRO USOS MÚLTIPLES SOLIVA (CENTESIMAL),"CALLE MANUEL FLORES CALDERÓN, 2",-4.492913,36.72602,371
+desfibrilador_9093,desfibrilador,EMPRESA Banco Unicaja ACERA DE LA MARINA (Vestíbulo entrada junto a puesto de control),"PLAZA DE LA MARINA, 3",-4.420565,36.718548,70
+desfibrilador_7284,desfibrilador,C. Deportivo Campo de futbol Santa Rosalía Maqueda (Cuarto de Árbitros),"CALLE ABEL, 2",-4.571374,36.728761,294
+desfibrilador_14288,desfibrilador,BIBLIOTECA MUNICIPAL SALVADOR RUEDA,"AVENIDA DE SANTIAGO RAMÓN Y CAJAL, 24",-4.423532,36.738762,86
+desfibrilador_74520,desfibrilador,"TOTEM (Alonso de Mudarra, 40)","CALLE DE ALONSO DE MUDARRA, 40",-4.512444,36.673102,315
+desfibrilador_7164,desfibrilador,Residencial Puerto de la Luz (Recepción frente puerta de entrada),"CALLE LAGARILLO, 25",-4.493271,36.758156,344
+desfibrilador_12484,desfibrilador,"TOTEM ( Jose Calderón,40)","CALLE JOSÉ CALDERÓN, 40",-4.537873,36.723254,284
+desfibrilador_3724,desfibrilador,OMAC - El Palo (Izq entrada),"CALLE REAL, 18",-4.358989,36.721294,16
+desfibrilador_80560,desfibrilador,TOTEM JOSÉ CALDERON,"CALLE JOSÉ CALDERÓN, 4",-4.536548,36.722234,284
+desfibrilador_11646,desfibrilador,CENTRO CIUDADANO PEDRO DITO,"CARRIL DE LA CORDOBESA, 12",-4.438553,36.707389,503
+desfibrilador_4041,desfibrilador,EMPRESA Gimnasio Vals Sport Teatinos (Recepción),"CALLE MESONERO ROMANOS, 11",-4.460218,36.721418,267
+desfibrilador_80034,desfibrilador,IES CIUDAD JARDIN (secretaría),"CALLE JEREZ PERCHET, 36",-4.417432,36.746662,96
+desfibrilador_3723,desfibrilador,"OMAC  Teatinos (entrada, junto conserjería)","CALLE DIEGO LÓPEZ DE ZÚÑIGA, 12",-4.468505,36.722906,239
+desfibrilador_12367,desfibrilador,TOTEM (Avda. Jane Bowles),"AVENIDA DE JANE BOWLES, 16",-4.426184,36.746545,103
+desfibrilador_12404,desfibrilador,EDUCACION Colegio Fundación Sagrada Familia,"AVENIDA DE SANTIAGO RAMÓN Y CAJAL, 41",-4.423288,36.743321,94
+desfibrilador_14365,desfibrilador,Centro Servicios Sociales El Palo,"CALLE DÁNVILA Y COLLADO, 4",-4.358281,36.719534,16
+desfibrilador_79882,desfibrilador,CLUB DE PETANCA CHURRIANA,"CALLE RIGOBERTA MENCHÚ, 1",-4.498674,36.665564,312
+desfibrilador_13687,desfibrilador,Centro Ciudadano Los Prados (Entrada),"CALLE DRIZA, 2",-4.475722,36.698727,216
+desfibrilador_6682,desfibrilador,EMPRESA El Corte Inglés Scala 2000(Junto a Agencia de Viajes),"CALLE DON CRISTIÁN, 7",-4.428977,36.718522,340
+desfibrilador_13051,desfibrilador,EDUCACION IES CAMPANILLAS(Entrada principal),"CALLE FAUSTO, 45",-4.550947,36.726772,288
+desfibrilador_3725,desfibrilador,OMAC  Campanillas (recepción 1ª Planta),"CALLE RAMÍREZ ARCAS, 2",-4.545194,36.727966,287
+desfibrilador_14267,desfibrilador,BIBLIOTECA JORGE LUIS BORGES,"CALLE RAMÍREZ ARCAS, 2",-4.544865,36.727731,287
+desfibrilador_13984,desfibrilador,"BIDA FARMA S. COOP. ANDALUZA (Edif. Oficinas, primera Planta, Puerta Izq.)","CALLE PROKÓFIEV, 2",-4.515517,36.713202,521
+desfibrilador_13985,desfibrilador,BIDA FARMA S. COOP. ANDALUZA (Almacén),"CALLE PROKÓFIEV, 2",-4.515543,36.713015,521
+desfibrilador_7166,desfibrilador,Centro Ciudadano Felix Ariza Gutierrez (Hall a la izquierda),"CALLE LA SONATA, 2",-4.469686,36.72124,238
+desfibrilador_12864,desfibrilador,CENTRO CIUDADANO PARQUE ARTESANAL( Salón a la derecha),"AVENIDA DE MANUEL RODRÍGUEZ, 7",-4.47902,36.734275,249
+desfibrilador_3212,desfibrilador,"BIBLIOTECA ""Narciso Diaz de Escovar"" El Torcal (Entrando a la Izquierda)","CALLE NIÑO DE GLORIA, 2",-4.448855,36.700483,170
+desfibrilador_3204,desfibrilador,ASAEC (Asociación Solidaridad Asistencial En Compañía),"CALLE VIRGEN DE LA SERVITA, 36",-4.444569,36.716579,132
+desfibrilador_6985,desfibrilador,LUIS PORTERO ABOGADOS (Recepción 2ºB,"PASILLO DE SANTA ISABEL, 15",-4.425119,36.719597,70
+desfibrilador_14224,desfibrilador,PARKING SALITRE,"CALLE SALITRE, 8",-4.426797,36.714306,153
+desfibrilador_3628,desfibrilador,Centro Servicios Sociales HUELIN (Entrando a la izquierda),"CALLE EMILIO DE LA CERDA, 24",-4.437795,36.70248,159
+desfibrilador_11616,desfibrilador,PARKING TEJON Y RODRIGUEZ (dentro de la garita),"CALLE TEJÓN Y RODRÍGUEZ, 9",-4.421483,36.723488,70
+desfibrilador_6762,desfibrilador,EMPRESA DEKRA Edificio Piramide. (Entrada),"CALLE SEVERO OCHOA, 6",-4.554503,36.735228,290
+desfibrilador_14268,desfibrilador,BIBLIOTECA SERAFIN ESTEBANEZ CALDERON,"CALLE RONDA DEL NORTE, 11",-4.567439,36.732474,294
+desfibrilador_4283,desfibrilador,EMPRESA Inovalis Málaga Propco Spain S.L. (garita),"CALLE SEVERO OCHOA, 16",-4.556617,36.735342,290
+desfibrilador_4286,desfibrilador,EMPRESA Indra Corporate Services S.L. (recepción),"CALLE SEVERO OCHOA, 23",-4.557369,36.735356,290
+desfibrilador_6763,desfibrilador,EMPRESA DEKRA Edificio HQ (Entrada),"CALLE SEVERO OCHOA, 2",-4.553989,36.736151,290
+desfibrilador_7127,desfibrilador,"UMA INSTITUTOS UNIVERSITARIOS. En el hall de la entrada, a mano derecha.","CALLE SEVERO OCHOA, 4",-4.554219,36.735612,290
+desfibrilador_7925,desfibrilador,EMPRESA Pública de Emergencia Sanitaria (Junto recepción),"CALLE SEVERO OCHOA, 28",-4.557237,36.739298,290
+desfibrilador_7039,desfibrilador,UMA Edif. Bioinnovación (Entre secretaría y el comedor),"CALLE SEVERO OCHOA, 34",-4.555335,36.738359,290
+desfibrilador_3748,desfibrilador,Promalaga(PTA) (en la entrada),"CALLE SEVERO OCHOA, 27",-4.556903,36.735978,290
+desfibrilador_80457,desfibrilador,CEIP VICENTE ALEIXANDRE (CENTESIMAL),"CAMINO DE LA TÉRMICA, 25",-4.446893,36.688225,507
+desfibrilador_6781,desfibrilador,"EMPRESA OPPLUS OPERACIONES Y SERVICIOS, S.A (Frente ascensor 4ª Planta Torre Norte)","CALLE SEVERO OCHOA, 51",-4.554907,36.738831,290
+desfibrilador_6782,desfibrilador,"EMPRESA OPPLUS, OPERACIONES Y SERVICIO, S.A (Frente ascensor 1ª PLanta. Torre sur)","CALLE SEVERO OCHOA, 51",-4.555378,36.73948,290
+desfibrilador_80137,desfibrilador,CENTRO DE EMPRESAS IS5 (CENTESIMAL),"CALLE SEVERO OCHOA, 61",-4.553097,36.740379,290
+desfibrilador_14024,desfibrilador,"TDK ELECTRONICS COMPONENTS, S.A.U. (PLANTA -2 – AREA PRODUCCION – SECCION MEDICION
+AUTOMÁTICA )","CALLE SEVERO OCHOA, 66",-4.560238,36.744924,290
+desfibrilador_14025,desfibrilador,"TDK ELECTRONICS COMPONENTS, S.A.U (PLANTA -1 – ENTRADA LABORATORIO I+D )","CALLE SEVERO OCHOA, 66",-4.560245,36.744945,290
+desfibrilador_6701,desfibrilador,EMPRESA CARDIVAIS S.A.,"CALLE SEVERO OCHOA, 64",-4.558542,36.743637,290
+desfibrilador_6702,desfibrilador,EMPRESA CARDIVAIS S.A,"CALLE SEVERO OCHOA, 64",-4.558079,36.743808,290
+desfibrilador_80079,desfibrilador,CEIP FUENTE ALEGRE (CENTESIMAL),"CALLE FUENTE ALEGRE, 7",-4.483149,36.745008,262
+desfibrilador_3654,desfibrilador,Centro de Formación Municipal,"CALLE PALESTINA, 7",-4.440305,36.717767,133
+desfibrilador_13048,desfibrilador,EDUCACION CE IES SIERRA BERMEJA (Consejería),"AVENIDA DE SANTIAGO RAMÓN Y CAJAL, 113",-4.423073,36.747434,86
+desfibrilador_7228,desfibrilador,Centro Ciudadano Victoria Kent (Recepción),"CALLE SIERRA DE ALMADÉN, 11",-4.450748,36.72702,269
+desfibrilador_10219,desfibrilador,EDUCACION CE IES Politécnico Jesús Marín (Sala de profesores),"CALLE DEL POLITÉCNICO, 1",-4.446934,36.71831,132
+desfibrilador_12326,desfibrilador,"TOTEM (Avda. Santiago Ramón y Cajal,69)","AVENIDA DE SANTIAGO RAMÓN Y CAJAL, 69",-4.423051,36.744916,94
+desfibrilador_3221,desfibrilador,ÁREA ESPAM (Recepción a la izquierda),"AVENIDA DE SANTIAGO RAMÓN Y CAJAL, 105",-4.422804,36.746599,86
+desfibrilador_10326,desfibrilador,"EMPRESA HOTEL SOHO Boutique Malaga (entrada principal, entrando a la derecha al lado de la puerta)","CALLE CÓRDOBA, 5",-4.422155,36.71698,72
+desfibrilador_3650,desfibrilador,Mercado Ciudad Jardín (entrada C/ Emilio Tuiller),"CALLE EMILIO THUILLIER, 101",-4.421964,36.746377,86
+desfibrilador_3752,desfibrilador,CULTURA Teatro Cervantes. Entrada principal,"CALLE RAMOS MARÍN, 1",-4.418774,36.724648,68
+desfibrilador_79816,desfibrilador,"TOTEM EL PALO (Arquitecto Eduardo Esteve, 9)","CALLE ARQUITECTO EDUARDO ESTEVE, 9",-4.362976,36.72012,21
+desfibrilador_73824,desfibrilador,EMPRESA MEDICAL CENTER LA MALAGUETA SL,"CALLE FARO, 2",-4.411807,36.717546,64
+desfibrilador_3686,desfibrilador,Mercado Churriana (Entrando a la derecha),"PLAZA MAYOR, 1",-4.503888,36.66837,312
+desfibrilador_7244,desfibrilador,Centro Ciudadano 26 de Febrero (Recepción),"CALLE FRANCISCO CARTER, 15",-4.429079,36.742128,106
+desfibrilador_11614,desfibrilador,BOMBEROS CENTRAL (Recepción parque),"PASEO MARTIRICOS, 12",-4.426711,36.728344,111
+desfibrilador_12527,desfibrilador,BOMBEROS (Parque Central)(R5 4456 HRH),"PASEO MARTIRICOS, 12",-4.426933,36.728366,111
+desfibrilador_14144,desfibrilador,BOMBEROS PARQUE BOMBEROS CENTRAL,"PASEO MARTIRICOS, 12",-4.426933,36.728366,111
+desfibrilador_12044,desfibrilador,CENTRO CIUDADANOS OLIAS,"CALLE LA SINFONÍA, 8",-4.320081,36.770589,343
+desfibrilador_12765,desfibrilador,CENTRO CIUDADANO JARAZMIN,"CALLE JUREL, 10",-4.33498,36.72801,3
+desfibrilador_12365,desfibrilador,TOTEM (Pl. de la Solidaridad),"PLAZA DE LA SOLIDARIDAD, 6",-4.431701,36.714631,152
+desfibrilador_3981,desfibrilador,METRO Estación La Isla (conserjería),"CALLE VELASCO, 1",-4.435709,36.708004,143
+desfibrilador_14701,desfibrilador,EDUCACION IES MARIA VICTORIA ATENCIA (junto a conserjeria),"CAMINO DE ROJAS, 2",-4.566346,36.732622,294
+desfibrilador_3518,desfibrilador,UMA E.T.S. de Arquitectura (Conserjería),"PLAZA EJIDO, 1",-4.419461,36.728134,66
+desfibrilador_3519,desfibrilador,UMA Facultad de Bellas Artes (Entrada 2º Edificio),"PLAZA EJIDO, 1",-4.4198,36.72764,66
+desfibrilador_3687,desfibrilador,OMAC Cruz de Humilladero,"CALLE CONDE DE GUADALHORCE, 15",-4.44336,36.714038,135
+desfibrilador_7144,desfibrilador,Centro Social La Asunción. (Hall),"CALLE ALOZAINA, 13",-4.447531,36.709911,147
+desfibrilador_12024,desfibrilador,CENTRO SOCIAL CARITAS (Barracones Universitarios),"CALLE DEL PADRE MONDÉJAR, 1",-4.419776,36.72729,66
+desfibrilador_8544,desfibrilador,EMPRESA GARUM MOTOR SL (junto despacho de jefe de ventas),"AVENIDA DE JUAN XXIII, 33",-4.444339,36.708486,146
+desfibrilador_65524,desfibrilador,CP ILUSTRE COLEGIO OFICIAL DE VETERINARIOS DE MALAGA,"PASAJE ESPERANTO, 1",-4.434215,36.718926,133
+desfibrilador_12764,desfibrilador,CENTRO CIUDADANO PORTADA ALTA,"CALLE ARCHIDONA, 23",-4.453084,36.717281,131
+desfibrilador_12904,desfibrilador,EDUCACION Colegio Europa (PABELLON SECRETARIA),"CALLE LOPE DE RUEDA, 181",-4.492474,36.746561,258
+desfibrilador_3624,desfibrilador,Parking Andalucia (Dentro cabina control),"AVENIDA DE ANDALUCÍA, 4",-4.427966,36.717296,340
+desfibrilador_3982,desfibrilador,METRO Estación La Unión. (Vestíbulo),"CALLE SANTA MARTA, 3",-4.440397,36.711171,140
+desfibrilador_3763,desfibrilador,OMAC  Centro(1ªplanta junto a los buzones),"PLAZA DE LA MERCED, 1",-4.417664,36.722853,70
+desfibrilador_3685,desfibrilador,La Caja Blanca (planta baja),"AVENIDA DEL EDITOR ÁNGEL CAFFARENA, 8",-4.474707,36.726775,248
+desfibrilador_3985,desfibrilador,METRO Estación Perchel (Vestíbulo),"CALLE EXPLANADA DE LA ESTACIÓN, 1",-4.431513,36.71268,142
+desfibrilador_3869,desfibrilador,Parking Carlos Haya. Fuera Cabina,"AVENIDA DE SANTA ROSA DE LIMA, 4",-4.449122,36.722123,130
+desfibrilador_4182,desfibrilador,METRO Estación Barbarela (Vestíbulo),"AVENIDA DE JUAN XXIII, 66",-4.445868,36.711617,137
+desfibrilador_3989,desfibrilador,METRO Estación Palacio de los Deportes (vestíbulo),"CALLE LEXICÓGRAFA MARÍA MOLINER, 2",-4.459343,36.685156,201
+desfibrilador_3984,desfibrilador,METRO Estación Puerta Blanca (Vestíbulo),"AVENIDA DE VELÁZQUEZ, 103",-4.455911,36.691444,192
+desfibrilador_74509,desfibrilador,EDUCACION CEIP RICARDO LEÓN,"CALLE ALMOGÍA, 11",-4.454092,36.717554,131
+desfibrilador_80461,desfibrilador,CEIP RICARDO DE LEÓN (CENTESIMAL),"CALLE ALMOGÍA, 11",-4.454092,36.717554,131
+desfibrilador_12466,desfibrilador,"TOTEM (C/ Lope de Rueda,63)","CALLE LOPE DE RUEDA, 63",-4.480775,36.738093,249
+desfibrilador_3987,desfibrilador,METRO Estación Portada Alta. (Vestíbulo),"CALLE CÓMPETA, 29",-4.453456,36.719264,131
+desfibrilador_80436,desfibrilador,CEIP CLARA CAMPOAMOR (CENTESIMAL),"AVENIDA IMPERIO ARGENTINA, 2",-4.457694,36.683667,361
+desfibrilador_74521,desfibrilador,"TOTEM (Magistrado Salvador Barbera, 18)","CALLE MAGISTRADO SALVADOR BARBERÁ, 18",-4.443876,36.724536,123
+desfibrilador_7247,desfibrilador,Centro Ciudadano La Mosca (Hall),"CALLE CONDE DE LAS NAVAS, 56",-4.370672,36.73002,25
+desfibrilador_3647,desfibrilador,Junta de Distrito El Palo,"CALLE MARTÍNEZ FALERO, 34",-4.356115,36.721025,16
+desfibrilador_74511,desfibrilador,TOTEM ( Plaza de Pio XII),"PLAZA DE PÍO XII, 1",-4.44358,36.717214,132
+desfibrilador_4223,desfibrilador,CENTRO DE SALUD Capuchinos - Salud Mental Guadalmedina ( entrada),"CALLE PEINADO, 9",-4.422806,36.731175,78
+desfibrilador_4124,desfibrilador,C. Deportivo Polideportivo José Paterna ( recepción),"CALLE PRACTICANTE FERNÁNDEZ ALCOLEA, 66",-4.354899,36.719097,16
+desfibrilador_79815,desfibrilador,POLIDEPORTIVOJOSÉ PATERNA,"CALLE PRACTICANTE FERNÁNDEZ ALCOLEA, 66",-4.356106,36.719451,16
+desfibrilador_11804,desfibrilador,TOTEM (C/ Horno 12),"CALLE HORNO, 12",-4.42394,36.720863,70
+desfibrilador_7265,desfibrilador,"Centro Ciudadano María Zambrano (Hall, al lado de la escalera)","CALLE LAS MORERAS, 2",-4.41689,36.743777,92
+desfibrilador_13544,desfibrilador,Centro Servicios Sociales CIUDAD JARDIN( hall a la derecha),"CALLE LAS MORERAS, 6",-4.417984,36.744304,92
+desfibrilador_79348,desfibrilador,Hospital Vithas Parque San Antonio,"AVENIDA DEL PINTOR JOAQUÍN SOROLLA, 2",-4.397617,36.723007,48
+desfibrilador_7226,desfibrilador,CULTURA Centro Cultural Vecinal San Julián (Hall),"CAMINO GUADALMAR A LA LOMA, 24",-4.471924,36.668133,325
+desfibrilador_3946,desfibrilador,"EDUCACIÓN CE Diocesano Padre Jacobo (pasillo planta baja, entre puerta entrada y salida)","CALLE GUADALAVIAR, 1",-4.437852,36.707933,143
+desfibrilador_80134,desfibrilador,HABITEC (CENTESIMAL),"CALLE MARÍA CURIE, 22",-4.547365,36.736311,290
+desfibrilador_6944,desfibrilador,Caseta de Control PTA (Planta baja),"AVENIDA DE JUAN LÓPEZ DE PEÑALVER, 1",-4.550639,36.732592,290
+desfibrilador_6721,desfibrilador,"EMPRESA ANOVO IBÉRICA MADRID, S.L.U. (En  zona de oficinas junto al Servicio Médico)","AVENIDA DE JUAN LÓPEZ DE PEÑALVER, 4",-4.550588,36.733009,290
+desfibrilador_4101,desfibrilador,EMPRESA EMBARBA SA,"AVENIDA DE VELÁZQUEZ, 327",-4.47612,36.674428,323
+desfibrilador_81152,desfibrilador,Campo de fútbol de Campanillas,"CALLE JOAQUÍN DICENTA, 4",-4.547415,36.729905,287
+desfibrilador_14265,desfibrilador,Centro Servicios Sociales CAMPANILLAS,"CALLE CRISTOBALINA FERNÁNDEZ, 4",-4.536719,36.723041,284
+desfibrilador_80438,desfibrilador,CENTRO CONTROL ACCESOS APARCAMIENTO Y VIGILANCIA PTA (CENTESIMAL),"AVENIDA DE JUAN LÓPEZ DE PEÑALVER, 2",-4.550242,36.732146,290
+desfibrilador_8853,desfibrilador,EMPRESA CC Málaga Factory (Galería principal frente ascensor ),"CALLE JAÉN, 3",-4.471032,36.686303,372
+desfibrilador_12946,desfibrilador,Centro Comercial Málaga Factory,"CALLE JAÉN, 3",-4.47097,36.685748,372
+desfibrilador_7926,desfibrilador,EMPRESA Pública de Emergencias Sanitarias (primera planta frente ascensor),"CALLE MARÍA CURIE, 7",-4.55011,36.737602,290
+desfibrilador_6641,desfibrilador,"EMPRESA Plaza Mayor Shopping S.A.U (Plaza Jazmínes, junto ascensores)","CALLE ALFONSO PONCE DE LEÓN, 4",-4.478657,36.656815,367
+desfibrilador_12884,desfibrilador,PISTAS DEPORTIVAS LAS PEDRIZAS,"CALLE DECANO EDUARDO PALANCA, 2",-4.51363,36.668363,318
+desfibrilador_4281,desfibrilador,EMPRESA MADES ( planta de Producción),"AVENIDA DE JUAN LÓPEZ DE PEÑALVER, 12",-4.55175,36.735237,290
+desfibrilador_4285,desfibrilador,EMPRESA Ahumados Ubago S.L. (comedor del personal),"CALLE CHARLES DARWIN, 3",-4.555882,36.743098,290
+desfibrilador_6642,desfibrilador,"EMPRESA Plaza Mayor Shopping S.A.U. (Edificio Ocio, Plaza central Food Court, Junto escaleras)","CALLE ALFONSO PONCE DE LEÓN, 5",-4.47817,36.657455,367
+desfibrilador_8184,desfibrilador,EMPRESA Belife Wellness Center  (Sala fitness-pasillo piscina cubierta),"CALLE MARÍA CURIE, 30",-4.547709,36.738903,290
+desfibrilador_4242,desfibrilador,CENTRO DE SALUD Nueva Málaga (consulta 4),"CALLE MAGISTRADO SALVADOR BARBERÁ, 22",-4.444634,36.725817,123
+desfibrilador_7824,desfibrilador,TOTEM (C/ Granada nº26),"CALLE GRANADA, 26",-4.420496,36.721701,70
+desfibrilador_3646,desfibrilador,CULTURA Alcazaba (Recepción),"CALLE ALCAZABILLA, 2",-4.417014,36.7206,70
+desfibrilador_3210,desfibrilador,CULTURA Fundación Picasso (Recepción),"PLAZA DE LA MERCED, 15",-4.417622,36.724059,68
+desfibrilador_6663,desfibrilador,TOTEM (Plaza de la Merced),"PLAZA DE LA MERCED, 16",-4.417618,36.723712,68
+desfibrilador_12866,desfibrilador,CENTRO CIUDADANO DE MAYORES GUADALMEDINA,"CALLE PINTOR BERROBIANCO MELÉNDEZ, 4",-4.443825,36.709209,140
+desfibrilador_4061,desfibrilador,EMPRESA Catedral. (Sacristía),"CALLE CÍSTER, 1",-4.41896,36.720384,70
+desfibrilador_4063,desfibrilador,EMPRESA Catedral (Atrio),"CALLE CÍSTER, 1",-4.419515,36.720505,70
+desfibrilador_7865,desfibrilador,TOTEM (Calle Císter),"CALLE CÍSTER, 1",-4.419308,36.720831,70
+desfibrilador_3863,desfibrilador,"Mercado Huelin ( C/Hoz, junto a escaleras)","CALLE LA HOZ, 37",-4.438281,36.702556,159
+desfibrilador_80052,desfibrilador,TOTEM (AVDA IMPERIO ARGENTINA 14),"AVENIDA IMPERIO ARGENTINA, 14",-4.453381,36.68197,361
+desfibrilador_3749,desfibrilador,"CULTURA Cine Albeniz( pasillo, entre sala 2 y 3 )","CALLE ALCAZABILLA, 9",-4.417065,36.72194,70
+desfibrilador_3983,desfibrilador,METRO Estación La Luz-La Paz. (Vestíbulo),"AVENIDA DE VELÁZQUEZ, 64",-4.451545,36.695526,179
+desfibrilador_6821,desfibrilador,POLICIA NACIONAL Comisaría Provincial (2ªPlanta),"PLAZA DE MANUEL AZAÑA, 3",-4.448703,36.714316,151
+desfibrilador_6822,desfibrilador,"POLICIA NACIONAL Comisaría Provincial (Puerta Principal, control acceso)","PLAZA DE MANUEL AZAÑA, 3",-4.448661,36.714387,151
+desfibrilador_3944,desfibrilador,EDUCACIÓN CE Diocesano Espíritu Santo. (Despacho dirección),"CALLE ALCALDE ROMERO RAGGIO, 15",-4.449247,36.702953,167
+desfibrilador_6666,desfibrilador,"TOTEM (Calle Alcazabilla nº12, frente Teatro Romano)","CALLE ALCAZABILLA, 12",-4.417246,36.721707,70
+desfibrilador_7034,desfibrilador,"UMA Aulario ""Severo Ochoa"" (Junto conserjería)","CALLE DE LEÓN TOLSTOI, 2",-4.47166,36.714257,228
+desfibrilador_3205,desfibrilador,"BIBLIOTECA ""Francisco de Quevedo""  Bda. La Luz (Junto a sala ordenadores)","PLAZA DE LA LUZ, 1",-4.453075,36.696185,179
+desfibrilador_11638,desfibrilador,CENTRO CIUDADANOS SAN CARLOS LITORAL,"CALLE DE FRANCISCO DE SALINAS, 6",-4.443754,36.690755,189
+desfibrilador_13524,desfibrilador,CENTRO CIUDADANOS Mª JESUS MORENO JIMENEZ,"CALLE JUAN FRANCÉS BOSCA, 20",-4.467862,36.726843,246
+desfibrilador_74518,desfibrilador,"TOTEM (Emilio Zola, 24)","CALLE EMILIO ZOLA, 24",-4.483544,36.734769,259
+desfibrilador_12604,desfibrilador,Ibis Budget Málaga Aeropuerto Avenida Velázquez (Recepción),"CALLE HORACIO QUIROGA, 33",-4.460914,36.69092,196
+desfibrilador_3186,desfibrilador,ÁREA CEMI (Módulo 4. Pasillo a la derecha),"CALLE CONCEJAL MUÑOZ CERVÁN, 3",-4.438879,36.69793,338
+desfibrilador_3626,desfibrilador,ÁREA Derechos Sociales ( Servicios Centrales) Entrada,"CALLE CONCEJAL MUÑOZ CERVÁN, 3",-4.439358,36.698192,338
+desfibrilador_6824,desfibrilador,METRO Estación Paraninfo,"AVENIDA DOLORES RODRÍGUEZ DE ARAGÓN, 13",-4.488594,36.717609,228
+desfibrilador_74517,desfibrilador,"TOTEM (C/Kandiusky, 2)","CALLE KANDINSKY, 2",-4.46369,36.714956,227
+desfibrilador_9094,desfibrilador,EMPRESA Banco Unicaja AVENIDA ANDALUCÍA (A la derecha del puesto de seguridad de la entrada),"AVENIDA DE ANDALUCÍA, 12",-4.430756,36.717348,133
+desfibrilador_4181,desfibrilador,METRO Estación el Torcal (Vestíbulo),"AVENIDA DE VELÁZQUEZ, 10",-4.44615,36.699685,170
+desfibrilador_3520,desfibrilador,UMA Facultades Turismo y CC. De la Comunicación (Conserjería),"CALLE DE LEÓN TOLSTOI, 4",-4.4704,36.714345,228
+desfibrilador_11689,desfibrilador,CENTRO CIUDADANO TRES CRUCES,"CALLE ALPARGATERITO, 2",-4.450749,36.701361,168
+desfibrilador_7227,desfibrilador,Centro Social de Mayores Miraflores (Hall),"CALLE GAZULES, 8",-4.439651,36.728572,114
+desfibrilador_7025,desfibrilador,"UMA Aulario ""Gerald Brenan"" (Entrada junto a conserjería)","CALLE DE ALBERT EINSTEIN, 2",-4.469386,36.715011,228
+desfibrilador_7024,desfibrilador,"UMA Aulario ""Isabel Oyarzabal"" (Entrada a la Izq.)","CALLE DE ALBERT EINSTEIN, 1",-4.469719,36.714894,228
+desfibrilador_12865,desfibrilador,ASOCIACIÓN DE VECINOS VICTORIANA CAPUCHINOS Y DE LA FUENTE,"PLAZA DEL PATROCINIO, 6",-4.418739,36.733395,90
+desfibrilador_13049,desfibrilador,EDUCACION CEIP VICENTE ALEIXANDRE(Consejería),"CAMINO DE LA TÉRMICA, 21",-4.447193,36.688666,191
+desfibrilador_3224,desfibrilador,"BIBLIOTECA ""Francisco Guillén Robles"" Sta. Paula (Frente a la entrada)","PLAZA DE VALENTÍN ORTIGOSA, 2",-4.445284,36.690738,188
+desfibrilador_79856,desfibrilador,Asociación Deportiva Club Tenis de Mesa,"CALLE ALCALDE JOSÉ HERNÁNDEZ, 4",-4.420359,36.746182,91
+desfibrilador_4184,desfibrilador,METRO Estación de Carranque. (Vestíbulo),"CALLE VIRGEN DE LA CABEZA, 2",-4.449235,36.718714,151
+desfibrilador_3764,desfibrilador,Instituto Municipal de la Vivienda. Entrada edificio,"CALLE DE SAINT-EXUPÉRY, 22",-4.457235,36.717168,150
+desfibrilador_11706,desfibrilador,CENTRO CIUDADANO RAFAEL DAVILA,"CALLE VIRGEN DEL PERPETUO SOCORRO, 11",-4.446338,36.715047,132
+desfibrilador_14244,desfibrilador,Centro Servicios Sociales BAILEN-MIRAFLORES,"CALLE TEJARES, 50",-4.437393,36.728517,518
+desfibrilador_14124,desfibrilador,METRO. Estación Atarazanas,"ALAMEDA PRINCIPAL, 18",-4.423421,36.717701,70
+desfibrilador_10364,desfibrilador,EMT Centro de Atención al Cliente -,"ALAMEDA PRINCIPAL, 47",-4.42465,36.716769,72
+desfibrilador_12366,desfibrilador,TOTEM ( Parque de Huelin),"PARQUE DE HUELIN, 1",-4.433141,36.705431,158
+desfibrilador_3965,desfibrilador,CULTURA CC María Victoria Atencia (conserjería),"CALLE OLLERÍAS, 34",-4.422476,36.725467,75
+desfibrilador_3225,desfibrilador,OMAC Puerto de la Torre (Recepción),"CALLE VÍCTOR HUGO, 1",-4.481565,36.736959,251
+desfibrilador_10567,desfibrilador,EMPRESA Vals Sport Cónsul,"CALLE DE SÓFOCLES, 11",-4.480723,36.722417,236
+desfibrilador_12324,desfibrilador,"TOTEM (Avda. Ntra. Sra. de las Guías,2)","AVENIDA DE NUESTRA SEÑORA DE LAS GUÍAS, 2",-4.421433,36.737773,85
+desfibrilador_3943,desfibrilador,EDUCACIÓN CE Diocesano Cardenal Herrera Oria (Frente secretaría),"PASAJE DE LOS ALMENDRALES, 6",-4.409633,36.73461,342
+desfibrilador_11707,desfibrilador,CENTRO CIUDADANOS GIRON,"GLORIETA DEL ESCULTOR ANTONIO LEIVA JIMÉNEZ, 1",-4.445161,36.698777,165
+desfibrilador_80542,desfibrilador,CEMENTERIO DE SAN MIGUEL (CENTESIMAL),"PLAZA DEL PATROCINIO, 8",-4.418479,36.733335,90
+desfibrilador_7245,desfibrilador,Centro Social de Mayores Cortijillo Bazán (Pasillo a la derecha),"CALLE SÁNCHEZ ALBARRÁN, 9",-4.420441,36.746908,86
+desfibrilador_3198,desfibrilador,ÁREA Archivo Mpal. (Patio a la derecha),"ALAMEDA PRINCIPAL, 23",-4.423174,36.717183,72
+desfibrilador_14464,desfibrilador,PABELLON MUNICIPAL DE BALONMANO PUERTO DE LA TORRE,"CALLE LOPE DE RUEDA, 162",-4.482927,36.740216,197
+desfibrilador_11805,desfibrilador,TOTEM ( Plaza de Felix Saenz),"PLAZA DE FÉLIX SÁENZ, 1",-4.423161,36.719031,70
+desfibrilador_7135,desfibrilador,Centro Ciudadano El Perchel (Hall),"CALLE LA SERNA, 10",-4.429624,36.714395,153
+desfibrilador_14245,desfibrilador,Centro Servicios Sociales CENTRO,"CALLE PADRE JORGE LAMOTHE, 4",-4.426088,36.721035,340
+desfibrilador_7324,desfibrilador,C. Deportivo Inacua Raqueta (Recepción),"CALLE MARILYN MONROE, 8",-4.454639,36.680364,232
+desfibrilador_7329,desfibrilador,C. Deportivo Inacua Málaga (Recepción ),"CALLE MARILYN MONROE, 8",-4.454857,36.68087,201
+desfibrilador_80669,desfibrilador,AGRSKINCARES,"CALLE SEVILLA, 7",-4.429691,36.724279,122
+desfibrilador_14266,desfibrilador,POLICIA LOCAL TERRITORIALCAMPANILLAS,"CALLE CRISTOBALINA FERNÁNDEZ, 17",-4.536401,36.722653,284
+desfibrilador_14366,desfibrilador,BIBLIOTECA EMILIO PRADOS,"CALLE ALMERÍA, 43",-4.356356,36.720715,16
+desfibrilador_10704,desfibrilador,EDUCACIÓN Piscina Fundación Victoria( junto a recepción),"CALLE OCTAVIO PICÓN, 19",-4.368013,36.724625,26
+desfibrilador_7088,desfibrilador,"UMA CENTRO INTERNACIONAL DE ESPAÑOL. Entrando al edificio, a la izquierda, al lado de Conserjería.","AVENIDA DE LA ESTACIÓN DE EL PALO, 4",-4.361494,36.720643,16
+desfibrilador_80044,desfibrilador,TOTEM CALLE LA ERA,"CALLE LA ERA, 24",-4.403095,36.733022,53
+desfibrilador_14287,desfibrilador,PARKING EL PALO,"CALLE ALONSO CARRILLO DE ALBORNOZ, 3",-4.360846,36.720809,16
+desfibrilador_14064,desfibrilador,MERCADO DEL PALO (Puerta de entrada por Juan Sebastian el Cano),"CALLE ALONSO CARRILLO DE ALBORNOZ, 5",-4.360873,36.720624,16
+desfibrilador_3180,desfibrilador,Centro Servicios Sociales Palma-Palmilla ( recepcion),"CALLE ALONSO CRUZADO, 4",-4.427627,36.742716,104
+desfibrilador_80442,desfibrilador,ESTACIÓN AUTOBUSES MUELLE HEREDIA (CENTESIMAL),"AVENIDA DE MANUEL AGUSTÍN HEREDIA, 1",-4.421198,36.71575,71
+desfibrilador_65525,desfibrilador,FACULTAD DE PSICOLOGÍA Y LOGOPEDIA( Universidad de Málaga),"CALLE DOCTOR ORTIZ RAMOS, 12",-4.498052,36.71613,228
+desfibrilador_11946,desfibrilador,CAMPO DE FÚTBOL (San Julián),"CALLE RIMSKY KORSAKOV, 9",-4.478465,36.664558,367
+desfibrilador_80088,desfibrilador,CENTRO FORMACIÓN E INCUBACIÓN PTA (CENTESIMAL),"CALLE FREDERICK TERMAN, 3",-4.554199,36.7403,290
+desfibrilador_80459,desfibrilador,CENTRO USOS MÚLTIPLES EL LIMONAR,"CALLE LA ERA, 17",-4.401429,36.733636,53
+desfibrilador_4123,desfibrilador,C. DEPORTIVO Tiro Pichón,"CALLE CORREGIDOR PEDRO ZAPATA, 5",-4.45281,36.711151,138
+desfibrilador_7846,desfibrilador,TOTEM (Paseo de Antonio Machado frente a la playa),"PASEO DE ANTONIO MACHADO, 18",-4.427841,36.709138,156
+desfibrilador_6662,desfibrilador,TOTEM (C/ Atarazanas junto Mercado),"CALLE ATARAZANAS, 13",-4.424241,36.718153,70
+desfibrilador_80138,desfibrilador,HOTEL ATARAZANAS (CENTESIMAL),"CALLE ATARAZANAS, 19",-4.424618,36.717848,70
+desfibrilador_74514,desfibrilador,"TOTEM (Poeta Bernardo de la Torre,2)","CALLE POETA BERNARDO DE LA TORRE, 2",-4.432588,36.73164,110
+desfibrilador_3633,desfibrilador,Parking San Juan (cabina control),"CALLE COMPOSITOR LEHMBERG RUIZ, 18",-4.432676,36.717979,133
+desfibrilador_13052,desfibrilador,RESIDENCIA ESCOLAR LA ROSALEDA (Entrando a la derecha),"AVENIDA DE LUIS BUÑUEL, 8",-4.428697,36.73324,109
+desfibrilador_13504,desfibrilador,EDUCACION IES LA ROSALEDA(junto a la Conserjería),"AVENIDA DE LUIS BUÑUEL, 8",-4.430033,36.733797,109
+desfibrilador_3634,desfibrilador,C. DEPORTIVO Estadio Atletismo Ciudad de Málaga (recepcion),"CALLE MIGUEL DE MÉRIDA NICOLICH, 2",-4.458689,36.680434,201
+desfibrilador_8454,desfibrilador,C. Deportivo  MARTÍN CARPENA(recepción),"CALLE MIGUEL DE MÉRIDA NICOLICH, 2",-4.459771,36.682335,201
+desfibrilador_3947,desfibrilador,EDUCACIÓN CE Diocesano Santa Rosa de Lima (Conserjeria),"CALLE ARGÉNTEA, 3",-4.445489,36.72124,113
+desfibrilador_79065,desfibrilador,EMPRESA ENJOY WELLNES,"CALLE ARGÉNTEA, 13",-4.445015,36.721188,113
+desfibrilador_3963,desfibrilador,CENTRO SOCIAL La Noria (conserjería),"AVENIDA DEL ARROYO DE LOS ÁNGELES, 50",-4.431266,36.728885,112
+desfibrilador_3517,desfibrilador,UMA Facultad de Ciencias Económicas y Empresariales (Entrada),"CALLE EJIDO, 6",-4.417907,36.727907,66
+desfibrilador_3986,desfibrilador,METRO Estación Princesa-Huelin (Vestíbulo),"CALLE HÉROE DE SOSTOA, 142",-4.4405,36.704226,143
+desfibrilador_80041,desfibrilador,TOTEM MARMOLES,"CALLE MÁRMOLES, 45",-4.431037,36.721437,339
+desfibrilador_14270,desfibrilador,PARKING CRUZ DE HUMILLADERO,"AVENIDA DE JOSÉ ORTEGA Y GASSET, 1",-4.441641,36.71199,139
+desfibrilador_7087,desfibrilador,UMA EDIF. SERVICIOS MÚLTIPLES. Al lado de conserjería.,"CALLE EJIDO, 1",-4.418162,36.727465,66
+desfibrilador_7086,desfibrilador,UMA PABELLÓN DE GOBIERNO. Al lado de Conserjería.,"CALLE EJIDO, 2",-4.416613,36.72736,66
+desfibrilador_7085,desfibrilador,"UMA PABELLON DE Gº. ADJ. Entrando a la derecha, al principio del pasillo.","CALLE EJIDO, 8",-4.417971,36.728547,66
+desfibrilador_12704,desfibrilador,"TOTEM (Plaza Monseñor Bocanegra,7)","PLAZA DE MONSEÑOR BOCANEGRA, 7",-4.439872,36.730229,114
+desfibrilador_12905,desfibrilador,EDUCACION CEIP PROFESOR TIERNO GALVAN (SALA PROFESORES),"CALLE ESQUILO, 4",-4.484732,36.722138,236
+desfibrilador_3622,desfibrilador,ÁREA Centro  Municipal de Acogida (En la entrada),"CALLE DONOSO CORTÉS, 2",-4.430208,36.708444,156
+desfibrilador_11944,desfibrilador,CENTRO MUNICIPAL DE ATENCIÓN A LA FAMILIA,"CALLE DONOSO CORTÉS, 4",-4.429883,36.708766,156
+desfibrilador_3627,desfibrilador,ÁREA Gerencia de Urbanismo (Entrada junto al Registro),"PASEO DE ANTONIO MACHADO, 24",-4.428395,36.709056,156
+desfibrilador_4244,desfibrilador,CENTRO DE SALUD La Roca,"CALLE DE MÁXIMO GORKY, 4",-4.434138,36.735503,110
+desfibrilador_3642,desfibrilador,"Policia Local Puerto de la Torre (Entrada, a la derecha)","CALLE PLAUTO, 2",-4.484931,36.736358,526
+desfibrilador_8426,desfibrilador,EMPRESA CD FiliPinos del Limonar (att. al cliente - Entrada),"CALLE LA ERA, 27",-4.403717,36.732737,53
+desfibrilador_80083,desfibrilador,PROMALAGA PÍNDOLA (AVDA Mª VICTORIA ATENCIA S/N) (CENTESIMAL),"AVENIDA MARÍA VICTORIA ATENCIA, 19",-4.485813,36.726126,386
+desfibrilador_12526,desfibrilador,BOMBEROS (Parque Churriana) (R4-9824 CTG),"CALLE ESCRITORA CARMEN BRAVO-VILLASANTE, 1",-4.513102,36.667681,358
+desfibrilador_12945,desfibrilador,EDUCACION CDP Sagrada Familia - El Monte,"CALLE FERRÁNDIZ, 54",-4.40854,36.727137,61
+desfibrilador_11584,desfibrilador,CME - RECEPCION (A LA IZQUIERDA),"CALLE LA ERA, 13",-4.399872,36.733698,43
+desfibrilador_74172,desfibrilador,EDUCACION CEIP LA ASUNCION,"CALLE MANUEL DE PALACIO, 15",-4.371095,36.725509,26
+desfibrilador_74171,desfibrilador,EDUCACION COLEGIO LA ASUNCIÓN (ASOC DEPORTIVA LA ASUNCION),"CALLE MANUEL DE PALACIO, 15",-4.371399,36.72532,26
+desfibrilador_10744,desfibrilador,ASOCIACIÓN CAIT AMAPPACE Málaga Este (Entrando izquierda),"CALLE JONÁS, 2",-4.416917,36.731686,76
+desfibrilador_13045,desfibrilador,COMUNIDAD DE PROPIETARIOS SANTA ANA,"CALLE AMADOR DE LOS RÍOS, 27",-4.369399,36.726392,26
+desfibrilador_3637,desfibrilador,Parking Camas (Fuera cabina control),"PLAZA ENRIQUE GARCÍA-HERRERA, 18",-4.424422,36.719818,70
+desfibrilador_13727,desfibrilador,SERVICIOS OPERATIVOS CHURRIANA,"CALLE PORTALES DE LAS CARMELITAS, 1",-4.502084,36.670022,312
+desfibrilador_74510,desfibrilador,"PARKING PIO BAROJA (fuera de recepción, a la derecha)","AVENIDA DE PÍO BAROJA, 5",-4.364854,36.720544,21
+desfibrilador_3922,desfibrilador,EDUCACIÓN CE Diocesano La Presentación. (Recepción),"CALLE OCTAVIO PICÓN, 21",-4.3683,36.724593,26
+desfibrilador_4246,desfibrilador,CENTRO DE SALUD Churriana (consulta nº2 plt baja),"CALLE ENRIQUE VAN DULKEN, 18",-4.498513,36.665118,368
+desfibrilador_74512,desfibrilador,"TOTEM (C/ Lorenza Correa, 48)","CALLE LORENZA CORREA, 48",-4.422628,36.739924,86
+desfibrilador_4021,desfibrilador,ASOCIACIÓN Teléfono de la Esperanza (entrada),"CALLE HURTADO DE MENDOZA, 3",-4.412356,36.727429,59
+desfibrilador_6661,desfibrilador,TOTEM ( C/ Molina Larios / Plaza del Obispo),"CALLE MOLINA LARIO, 9",-4.420111,36.719955,70
+desfibrilador_6984,desfibrilador,HOTEL AC Hotel Málaga Palacios (Recepción),"CALLE CORTINA DEL MUELLE, 1",-4.419711,36.71906,70
+desfibrilador_14226,desfibrilador,BIBLIOTECA  JOSE MORENO VILLA,"CALLE DEL MAESTRO VERT, 21",-4.50154,36.665689,311
+desfibrilador_9206,desfibrilador,Parque Auxiliar Hermanas Bronte (Garita vigilancia Puesto Control acceso),"CALLE HERMANAS BRONTË, 43",-4.466881,36.695094,218
+desfibrilador_79083,desfibrilador,EMPRESA TECMAGLOS (recepción),"CALLE RIGOLETTO, 10",-4.470109,36.707529,206
+desfibrilador_3941,desfibrilador,EDUCACIÓN CE Diocesano San Julián (Patio),"CAMINO DE LOS CARABINEROS, 22",-4.474239,36.666388,325
+desfibrilador_12467,desfibrilador,"TOTEM (C/ Corregidor Francisco de Molina,1)","CALLE CORREGIDOR FRANCISCO DE MOLINA, 1",-4.44797,36.713677,151
+desfibrilador_9785,desfibrilador,"MERCAMÁLAGA (Mercado de pescados, junto a pasillo central en planta baja.)","AVENIDA DE JOSÉ ORTEGA Y GASSET, 553",-4.52312,36.705283,224
+desfibrilador_9786,desfibrilador,"MERCAMÁLAGA (Edificio de Administración, en planta baja)","AVENIDA DE JOSÉ ORTEGA Y GASSET, 553",-4.521444,36.705384,224
+desfibrilador_9787,desfibrilador,MERCAMÁLAGA (MERCADO DE FRUTAS Y HORTALIZAS  junto a pasillo central planta baja),"AVENIDA DE JOSÉ ORTEGA Y GASSET, 553",-4.518818,36.704982,224
+desfibrilador_80043,desfibrilador,TOTEM MANUEL AGUSTIN HEREDIA,"AVENIDA DE MANUEL AGUSTÍN HEREDIA, 26",-4.423868,36.713631,72
+desfibrilador_80441,desfibrilador,PARROQUIA SANTA Mª ESTRELLA DE LOS MARES (CENTESIMAL),"CALLE GUADALHORCE, 1",-4.464732,36.669326,326
+desfibrilador_80435,desfibrilador,CEIP MANUEL DE FALLA (CENTESIMAL),"CALLE BOCANEGRA, 3",-4.445861,36.701872,164
+desfibrilador_4245,desfibrilador,CENTRO DE SALUD Huelin (consulta 15),"CALLE DEL PINTOR DE LA FUENTE GRIMA, 1",-4.434455,36.70509,158
+desfibrilador_4023,desfibrilador,"EMPRESA Coysema Abogados (1ªplt, oficina 5, pasillo)","ALAMEDA DE COLÓN, 15",-4.424272,36.714496,72
+desfibrilador_13724,desfibrilador,"CENTRO CIUDADANOS ""EL TARAJAL"" ADACEMA","CALLE GENERACIÓN, 7",-4.507996,36.705323,222
+desfibrilador_74507,desfibrilador,"PARQUE AUXILIAR HERMANAS BRONTE (GARITA VIGILANCIA (Puesto de control de acceso, entrada
+del centro)","CALLE HERMANAS BRONTË, 87",-4.465694,36.694936,218
+desfibrilador_12584,desfibrilador,TOTEM (Avda. Plutarco),"AVENIDA DE PLUTARCO, 75",-4.474399,36.721188,237
+desfibrilador_7027,desfibrilador,"UMA Aulario ""López de Peñalver"" (Junto conserjería)","CALLE DE JIMÉNEZ FRAUD, 10",-4.475774,36.717983,228
+desfibrilador_7184,desfibrilador,Centro Ciudadano El Romeral (Pasillo principal),"CALLE ESQUILO, 29",-4.477974,36.723482,364
+desfibrilador_4001,desfibrilador,Club deportivo fútbol El Romeral. Oficinas,"CALLE NAVARRO LEDESMA, 235",-4.478382,36.724233,364
+desfibrilador_79639,desfibrilador,TOTEM AVENIDA DE PLUTARCO,"AVENIDA DE PLUTARCO, 18",-4.479422,36.721356,364
+desfibrilador_4224,desfibrilador,CENTRO DE SALUD Carlinda ( consulta 3),"CALLE ALCALDE JOSÉ LUIS ESTRADA, 16",-4.447562,36.731109,273
+desfibrilador_4201,desfibrilador,CENTRO DE SALUD Alameda-Perchel (Plnnta Baja-Consulta Técnica),"AVENIDA DE MANUEL AGUSTÍN HEREDIA, 34",-4.425243,36.712233,72
+desfibrilador_7136,desfibrilador,Centro Ciudadano Parque Mediterráneo (Hall),"CALLE FRANCISCO JIMÉNEZ LOMAS, 6",-4.444388,36.694474,181
+desfibrilador_79091,desfibrilador,EMPRESA ASISA DENTAL II,"AVENIDA DEL COMANDANTE BENÍTEZ, 7",-4.425468,36.715017,72
+desfibrilador_80679,desfibrilador,"AAVV 13 DE NOVIEMBRE ""LOS PRADOS""","CALLE MANAGUA, 10",-4.477136,36.701257,212
+desfibrilador_14269,desfibrilador,BIBLIOTECA MARIA ZAMBRANO,"CALLE GUADALETE, 6",-4.437625,36.701527,159
+desfibrilador_3630,desfibrilador,"Centro Servicios Sociales Carretera Cádiz( plt baja, a la izquierda)","AVENIDA DE ISAAC PERAL, 23",-4.456426,36.695217,193
+desfibrilador_80543,desfibrilador,CSSC CARRETERA CÁDIZ (CENTESIMAL),"AVENIDA DE ISAAC PERAL, 23",-4.456426,36.695217,193
+desfibrilador_3761,desfibrilador,"Palacio de Ferias y Congresos (Pabellón 2, plt baja, junto aseos)","AVENIDA DE JOSÉ ORTEGA Y GASSET, 201",-4.460871,36.705647,512
+desfibrilador_8346,desfibrilador,EMPRESA Palacio de Ferias y Congresos FYCMA. (Pasillo central planta 5ª),"AVENIDA DE JOSÉ ORTEGA Y GASSET, 201",-4.459135,36.705138,512
+desfibrilador_8348,desfibrilador,EMPRESA Palacio de Ferias y Congresos de Málaga. FYCMA (Junto a Aseos 1+2  ),"AVENIDA DE JOSÉ ORTEGA Y GASSET, 201",-4.459918,36.706467,512
+desfibrilador_8349,desfibrilador,EMPRESA Palacio de Ferias y Congresos. FYCMA (Vestíbulo de entrada),"AVENIDA DE JOSÉ ORTEGA Y GASSET, 201",-4.459058,36.704821,512
+desfibrilador_7036,desfibrilador,UMA I + D y Biblioteca de Ciencias (Entrada entre el mostrador atención y ascensor),"CALLE DE JIMÉNEZ FRAUD, 2",-4.473124,36.714694,228
+desfibrilador_80596,desfibrilador,TOTEM C/ JOSÉ ITURBI,"CALLE DE JOSÉ ITURBI, 3",-4.443417,36.72587,123
+desfibrilador_4262,desfibrilador,EMPRESA ANP Servicio de Prevencion Ajeno,"PASEO MARÍTIMO ANTONIO BANDERAS, 4",-4.436688,36.698499,177
+desfibrilador_8711,desfibrilador,"TOTEM (Paseo Marítimo Antonio Banderas, 4)","PASEO MARÍTIMO ANTONIO BANDERAS, 4",-4.436457,36.698413,177
+desfibrilador_6667,desfibrilador,TOTEM (Plaza de la Constitución nº9),"PLAZA DE LA CONSTITUCIÓN, 9",-4.421974,36.72131,70
+desfibrilador_12025,desfibrilador,CENTRO CIUDADANO CORTIJO ALTO (entrando a la derecha),"CALLE DE QUASIMODO, 21",-4.465234,36.710999,205
+desfibrilador_6828,desfibrilador,METRO Estación El Cónsul,"AVENIDA DE JENOFONTE, 20",-4.484447,36.717038,228
+desfibrilador_3688,desfibrilador,Jefatura de Policia El Palo (entrada a la izquierda),"AVENIDA DE SALVADOR ALLENDE, 161",-4.353139,36.718261,14
+desfibrilador_10327,desfibrilador,EMPRESA HOTEL SOHO BOUTIQUE CASTILLO DE SANTA CATALINA (recepción),"CALLE RAMOS CARRIÓN, 38",-4.393896,36.725327,47
+desfibrilador_6664,desfibrilador,"TOTEM (Paseo Marítimo Pablo Ruiz Picasso, frente al nº12)","PASEO MARÍTIMO PABLO RUIZ PICASSO, 12",-4.405899,36.719907,51
+desfibrilador_3629,desfibrilador,CULTURA Jardín Botánico (recepción),"CAMINO DEL JARDÍN BOTÁNICO, 3",-4.426424,36.759724,102
+desfibrilador_4261,desfibrilador,EMPRESA HOTEL Gran Hotel Miramar,"PASEO DE REDING, 24",-4.40767,36.720527,51
+desfibrilador_3194,desfibrilador,Bomberos Churriana (En los vestuarios),"CALLE ESCRITORA CARMEN BRAVO-VILLASANTE, 16",-4.512912,36.667543,358
+desfibrilador_11806,desfibrilador,TOTEM (Asisa),"PASEO MARÍTIMO ANTONIO BANDERAS, 5",-4.437972,36.696207,177
+desfibrilador_3757,desfibrilador,Promalaga (incubadora) ( en la entrada),"CALLE DE LA GITANILLA, 17",-4.496599,36.702476,219
+desfibrilador_10397,desfibrilador,TOTEM (PTA - Graham Bell),"CALLE GRAHAM BELL, 6",-4.547496,36.733653,290
+desfibrilador_13728,desfibrilador,CENTRO CIUDADANO PLAZA MONTAÑO,"CALLE DOS ACERAS, 23",-4.420637,36.725651,75
+desfibrilador_14225,desfibrilador,MERCADO ATARAZANAS,"CALLE ATARAZANAS, 10",-4.424164,36.718175,70
+desfibrilador_11664,desfibrilador,Centro Servicios Sociales CHURRIANA,"CALLE MAESTRO USANDIZAGA, 15",-4.503737,36.662265,310
+desfibrilador_7268,desfibrilador,Centro Ciudadano Cortijo de Mazas (Entrada),"CALLE SIERRA DE GATA, 18",-4.50089,36.649343,309
+desfibrilador_3516,desfibrilador,UMA Facultad de Ciencias de la Salud (Conserjería),"CALLE ARQUITECTO FRANCISCO PEÑALOSA, 3",-4.500081,36.715396,228
+desfibrilador_3513,desfibrilador,UMA E.T.S.I. Industriales (Conserjería),"CALLE ARQUITECTO FRANCISCO PEÑALOSA, 6",-4.492541,36.715171,228
+desfibrilador_7006,desfibrilador,"UMA Edif. Ada Byron (Entrando edificio,  izquierda  2ª columna).","CALLE ARQUITECTO FRANCISCO PEÑALOSA, 18",-4.500105,36.71663,228
+desfibrilador_11945,desfibrilador,POLICIA LOCAL TERRITORIAL CRUZ DE HUMILLADERO,"CALLE VIRGEN DE LA FUENSANTA, 1",-4.443339,36.714518,135
+desfibrilador_3765,desfibrilador,Policía Local Churriana. (Recepción),"CALLE SEDELLA, 38",-4.503123,36.662132,310
+desfibrilador_4226,desfibrilador,CENTRO DE SALUD Carranque- Rehabilitación ( consulta 6),"CALLE VIRGEN INMACULADA, 15",-4.441793,36.716991,133
+desfibrilador_4225,desfibrilador,CENTRO DE SALUD Carranque- Salud Mental(entrada),"CALLE VIRGEN INMACULADA, 2",-4.442577,36.718305,132
+desfibrilador_4222,desfibrilador,CENTRO DE SALUD Capuchinos ( consulta 3),"CALLE ACTRIZ ROSARIO PINO, 1",-4.424731,36.731585,86
+desfibrilador_13726,desfibrilador,POLICIA LOCAL TERRITORIAL GIAA,"CALLE ACTRIZ ROSARIO PINO, 1",-4.424851,36.730905,86
+desfibrilador_6761,desfibrilador,"EMPRESA Centro Comercial Rosaleda (Planta baja,  frente a la entrada al hipermercado).","AVENIDA DE SIMÓN BOLÍVAR, 26",-4.431961,36.735004,110
+desfibrilador_7141,desfibrilador,"Centro Social de Mayores Antonio Martero ·El Seneca"" (Entrada a la izquierda)","CALLE LA UNIÓN, 35",-4.438191,36.711023,141
+desfibrilador_3635,desfibrilador,CULTURA MUPAM. (Entrada),"PASEO DE REDING, 1",-4.412478,36.721194,63
+desfibrilador_3942,desfibrilador,EDUCACIÓN CE Diocesano San Vicente Paúl,"CALLE LA UNIÓN, 81",-4.443285,36.708765,141
+desfibrilador_3215,desfibrilador,Bomberos Las Piramides (Recepción a la derecha),"CAMINO DEL PATO, 35",-4.45296,36.68626,198
+desfibrilador_12525,desfibrilador,BOMBEROS (Parque Las Pirámides)(R3-8303 HFL),"CAMINO DEL PATO, 35",-4.452989,36.686227,198
+desfibrilador_3962,desfibrilador,DIPUTACIÓN edificio A (conserjería),"CALLE PACÍFICO, 54",-4.444052,36.689007,191
+desfibrilador_8484,desfibrilador,EMPRESA SALUD FARMACIA CASTRO NOGALES,"CAMINO DEL PATO, 21",-4.451529,36.688712,198
+desfibrilador_3961,desfibrilador,DIPUTACION edificio B (conserjería),"CALLE PACÍFICO, 52",-4.444338,36.688504,191
+desfibrilador_8712,desfibrilador,TOTEM (Pacífico 43),"CALLE PACÍFICO, 43",-4.441056,36.692144,182
+desfibrilador_3641,desfibrilador,Centro Social  Rafael Gonzalez  Luna(Recepción),"CALLE VIRGEN DE LA CANDELARIA, 2",-4.447993,36.718502,132
+desfibrilador_9824,desfibrilador,EDUCACION CE I.E.S. SANTA BARBARA,"AVENIDA DE EUROPA, 128",-4.461009,36.69539,363
+desfibrilador_4221,desfibrilador,CENTRO DE SALUD Limonar ( Consulta 7),"CALLE REPÚBLICA ARGENTINA, 4",-4.399303,36.725991,49
+desfibrilador_7264,desfibrilador,Centro Ciudadano Jorge Macias (Recepción),"CALLE DOCTOR GÁLVEZ MOLL, 5",-4.427195,36.739114,378
+desfibrilador_8713,desfibrilador,TOTEM (Plaza Malagueta),"PLAZA DE LA MALAGUETA, 1",-4.409787,36.718149,64
+desfibrilador_8931,desfibrilador,"C. Deportivo Cerrado de Calderón (planta baja, frente a vestuario de niños)","CALLE LOS FLAMENCOS, 19",-4.384221,36.727228,35
+desfibrilador_3217,desfibrilador,Policía Local Centro (Entrando a la derecha),"AVENIDA DE LA ROSALEDA, 19",-4.425358,36.724766,69
+desfibrilador_7924,desfibrilador,CP Colegio Oficial de Enfermeía de Málaga (Entrada),"CALLE JUAN DE HERRERA, 38",-4.427868,36.726006,122
+desfibrilador_3949,desfibrilador,EDUCACIÓN CE Fundación Victoria (Recepción: Entrando a la derecha),"CALLE CONDE DE TENDILLA, 26",-4.41243,36.729968,517
+desfibrilador_3621,desfibrilador,ADMÓN CIFAL Málaga- entrando a la izquierda,"AVENIDA DE CERVANTES, 1",-4.41649,36.719711,72
+desfibrilador_7128,desfibrilador,"UMA RECTORADO (PARQUE). Entrando, a la izquierda, junto a la puerta de Conserjería.","AVENIDA DE CERVANTES, 2",-4.416035,36.71988,72
+desfibrilador_14146,desfibrilador,POLICIA LOCAL AYUNTAMIENTO. (RETEN),"AVENIDA DE CERVANTES, 4",-4.41493,36.720143,72
+desfibrilador_3769,desfibrilador,OMAC  Churriana,"PLAZA DE LA INMACULADA, 11",-4.503155,36.669321,312
+desfibrilador_4125,desfibrilador,C. Deportivo Ciudad Jardín (recepción),"PLAZA DE JOHN F. KENNEDY, 3",-4.42374,36.750319,86
+desfibrilador_14744,desfibrilador,POLIDEPORTIVO CIUDAD JARDIN,"PLAZA DE JOHN F. KENNEDY, 3",-4.423743,36.750058,86
+desfibrilador_3196,desfibrilador,Parking Cervantes. Dentro Cabina (recepción),"CALLE CERVANTES, 6",-4.409909,36.720225,64
+desfibrilador_14285,desfibrilador,BIBLIOTECA MUNICIPAL ALBERTO JIMENEZ FRAUD,"CALLE DOCTOR GÁLVEZ MOLL, 15",-4.429003,36.739437,378
+desfibrilador_3762,desfibrilador,Junta Municipal Bailén Miraflores. Junto a la OMAC,"CALLE MARTÍNEZ MALDONADO, 58",-4.438694,36.721593,160
+desfibrilador_7870,desfibrilador,"TOTEM (Puerto, Palmeral de las Sorpresas, junto a cafetería ""Granier"")","PASEO DE LOS CURAS, 2",-4.415655,36.718301,71
+desfibrilador_3182,desfibrilador,"BIBLIOTECA "" Bernabé Fernández Canivell""  EL Palo (Sala general)","CALLE PRACTICANTE PEDRO ROMÁN, 7",-4.374521,36.721649,30
+desfibrilador_13685,desfibrilador,Asociación Torre de las Palomas (La Araña) - Dentro del salón a la izq,"CALLE ESCRITOR AGUILAR Y LORA, 2",-4.326727,36.712499,1
+desfibrilador_9024,desfibrilador,EMPRESA HOTEL Málaga Alameda Centro (Recepción entrada cuarto maletas),"AVENIDA DE LA AURORA, 31",-4.43273,36.715971,152
+desfibrilador_9865,desfibrilador,EMPRESA CLINICA MAXILUM (GABINETE 1),"CALLE GABRIEL CELAYA, 7",-4.431699,36.714721,152
+desfibrilador_3754,desfibrilador,Protección Civil Base ADTV(entrando de frente),"CALLE HUERTO DE MONJAS, 39",-4.425329,36.725915,69
+desfibrilador_12325,desfibrilador,"TOTEM ( Anda. del Doctor Marañón, 41)","AVENIDA DEL DOCTOR MARAÑÓN, 41",-4.428455,36.731508,111
+desfibrilador_7266,desfibrilador,ÁREA Puerta Única (Recepción),"CALLE HUERTO DE MONJAS, 29",-4.425012,36.725971,69
+desfibrilador_80046,desfibrilador,TOTEM CALLE ESCRITOR JULIO BALBAS,"CALLE DEL ESCRITOR JULIO BALBAS, 16",-4.49897,36.661821,368
+desfibrilador_13686,desfibrilador,Centro de Recursos Asociativos,"CALLE BOLIVIA, 63",-4.377898,36.72166,30
+desfibrilador_7845,desfibrilador,"TOTEM (Paseo Marítimo Ciudad de Melilla, 10)","PASEO MARÍTIMO CIUDAD DE MELILLA, 10",-4.412723,36.715543,64
+desfibrilador_14228,desfibrilador,MERCADO BAILEN,"PLAZA BAILÉN, 8",-4.431812,36.724382,122
+desfibrilador_80084,desfibrilador,PROMÁLAGA CITYLAB (CENTESIMAL),"PLAZA PINTOR EUGENIO CHICANO, 4",-4.422785,36.723083,70
+desfibrilador_7246,desfibrilador,Centro Ciudadano Jose María Gutierrez Romera (Entrada patio cubierto),"CALLE REPÚBLICA ARGENTINA, 11",-4.399453,36.726904,52
+desfibrilador_12364,desfibrilador,ÁREA SERVICIOS OPERATIVOS DISTRITO 11 (Teatinos),"CALLE DEL DOCTOR MIGUEL DÍAZ RECIO, 1",-4.465404,36.725154,241
+desfibrilador_3521,desfibrilador,UMA Facultades CC. De la Educación y Psicología (Conserjería),"BULEVAR LOUIS PASTEUR, 25",-4.469112,36.716776,228
+desfibrilador_7129,desfibrilador,"UMA SCI/SCAI. A la entrada del edificio, a la derecha.","BULEVAR LOUIS PASTEUR, 33",-4.473551,36.716046,228
+desfibrilador_3524,desfibrilador,UMA Facultad de Ciencias,"BULEVAR LOUIS PASTEUR, 31",-4.472818,36.716252,228
+desfibrilador_7040,desfibrilador,UMA Contenedor Cultural (Frente puerta principal),"BULEVAR LOUIS PASTEUR, 29",-4.471783,36.716339,228
+desfibrilador_7050,desfibrilador,"UMA JARDIN BOTANICO. En el acceso al ascensor, totalmente visible desde la puerta principal al Jardín.","BULEVAR LOUIS PASTEUR, 29",-4.471788,36.716384,228
+desfibrilador_7038,desfibrilador,UMA Biblioteca General (hall principal junto puerta entrada),"BULEVAR LOUIS PASTEUR, 28",-4.471302,36.717604,228
+desfibrilador_6825,desfibrilador,METRO Estación Universidad,"BULEVAR LOUIS PASTEUR, 30",-4.472082,36.717289,228
+desfibrilador_12524,desfibrilador,BOMBEROS (Parque Las Pirámides)(R2-9812 CTG),"CALLE ISOLDA, 11",-4.470641,36.709007,206
+desfibrilador_6827,desfibrilador,METRO Estación El Clínico,"BULEVAR LOUIS PASTEUR, 13",-4.478196,36.716874,228
+desfibrilador_4183,desfibrilador,METRO Estación Ciudad de la Justicia. (Vestíbulo),"BULEVAR LOUIS PASTEUR, 12",-4.463091,36.718044,227
+desfibrilador_6684,desfibrilador,"EMPRESA El Corte Inglés Bahía Málaga (Planta baja, zona joyería)","CALLE HAMLET, 2",-4.459624,36.710349,205
+desfibrilador_7005,desfibrilador,UMA Compl. Polideportivo (2ªPlanta Información),"BULEVAR LOUIS PASTEUR, 41",-4.480864,36.715828,228
+desfibrilador_3527,desfibrilador,UMA E.T.S.I. Informática y Telecomunicaciones (Cerca de Conserjería),"BULEVAR LOUIS PASTEUR, 35",-4.476016,36.715824,228
+desfibrilador_3528,desfibrilador,"UMA E.T.S.I. Informática y Telecomunicaciones (Módulo 3, Pl. 0, Aula 401)","BULEVAR LOUIS PASTEUR, 35",-4.475938,36.715863,228
+desfibrilador_7028,desfibrilador,"UMA Aulario ""Rosa de Gálvez"" (Entrada bajo TV)","BULEVAR LOUIS PASTEUR, 35",-4.475607,36.714678,228
+desfibrilador_7130,desfibrilador,UMA COMPL. POLIDEPORTIVO. Planta baja del edificio,"BULEVAR LOUIS PASTEUR, 39",-4.480886,36.71635,228
+desfibrilador_9044,desfibrilador,CP COLEGIO ADMINISTRADORES DE FINCAS DE MÁLAGA Y MELILLA (recepción),"CALLE COMPOSITOR LEHMBERG RUIZ, 10",-4.432047,36.71803,133
+desfibrilador_14305,desfibrilador,BIBLIOTECA MUNICIPAL JOSE MARIA HINOJOSA,"CALLE MANUEL RIVADENEYRA, 8",-4.468069,36.725427,244
+desfibrilador_4247,desfibrilador,CENTRO DE SALUD El Consul (admisión),"CALLE DE ANDRÓMEDA, 17",-4.476598,36.723826,364
+desfibrilador_12845,desfibrilador,CENTRO CIUDADANOS PARQUE EL OESTE (1ª planta),"CALLE REALENGA DE SAN LUIS, 11",-4.448559,36.693921,181
+desfibrilador_3523,desfibrilador,UMA Facultad de Filosofía y Letras (Conserjería),"BULEVAR LOUIS PASTEUR, 27",-4.470764,36.716555,228
+desfibrilador_3522,desfibrilador,UMA Facultad de Derecho (Entrada),"BULEVAR LOUIS PASTEUR, 26",-4.469499,36.71762,228
+desfibrilador_3525,desfibrilador,UMA Facultad de Medicina (Entrada),"BULEVAR LOUIS PASTEUR, 32",-4.474232,36.716966,228
+desfibrilador_3526,desfibrilador,UMA Facultad de Medicina (Conserjería),"BULEVAR LOUIS PASTEUR, 32",-4.474123,36.717057,228
+desfibrilador_65544,desfibrilador,UMA Servicios Sanitarios de PRL,"BULEVAR LOUIS PASTEUR, 32",-4.474232,36.716966,228
+desfibrilador_3200,desfibrilador,Bomberos Alameda- Teatinos  (Despacho de mando),"CALLE ISOLDA, 7",-4.470266,36.708981,206
+desfibrilador_4141,desfibrilador,"UMA CIMES En la planta baja (dcha),cerca de la Sala de espera.","CALLE DEL MARQUÉS DE BECCARIA, 3",-4.472257,36.718039,228
+desfibrilador_11624,desfibrilador,ASOCIACIÓN DE VECINOS LA TÉRMICA,"CALLE NUESTRA SEÑORA DE LAS CANDELAS, 11",-4.449689,36.687252,198
+desfibrilador_7026,desfibrilador,"UMA Aulario ""Juan Antonio Ramírez"" (Entrada Dcha.)","AVENIDA DEL DOCTOR MANUEL DOMÍNGUEZ, 10",-4.467839,36.715325,228
+desfibrilador_12766,desfibrilador,ASPAYM MALAGA,"CALLE ARISTÓFANES, 8",-4.482353,36.72156,236
+desfibrilador_14306,desfibrilador,BIBLIOTECA MUNICIPAL VICENTE ESPINEL,"CALLE ESCRITORA MATILDE DEL NIDO, 1",-4.482504,36.738224,250
+desfibrilador_80431,desfibrilador,CEIP HANS CHRISTIAN ANDERSEN (CENTESIMAL),"CALLE DULCE CHACÓN, 1",-4.438511,36.709984,141
+desfibrilador_80087,desfibrilador,PROMÁLAGA ÁLAMOS (CENTESIMAL),"CALLE ÁLAMOS, 34",-4.418763,36.723347,70
+desfibrilador_3211,desfibrilador,Policía Local GIP(entrada),"CALLE JOSÉ ORTEGA LUQUE, 18",-4.449861,36.724842,126
+desfibrilador_3750,desfibrilador,CULTURA MIMMA (MUSEO INT. MUSICA) (entrada ),"CALLE BEATAS, 15",-4.420113,36.72343,70
+desfibrilador_3702,desfibrilador,Centro Ciudadanos Antonio Sánchez Gómez,"CAMINO DE CASTILLEJOS, 6",-4.445357,36.725483,123
+desfibrilador_80433,desfibrilador,CEIP MARÍA ZAMBRANO (CENTESIMAL),"CALLE HAMLET, 23",-4.465683,36.710282,205
+desfibrilador_10667,desfibrilador,ASOCIACIÓN Comedor Ángeles Malgueños de la Noche (entrada),"CALLE FUENTECILLA, 2",-4.426941,36.719252,340
+desfibrilador_14271,desfibrilador,Centro Servicios Sociales CRUZ DE HUMILLADERO,"CALLE FERNÁNDEZ FERMINA, 7",-4.440905,36.713609,135
+desfibrilador_3945,desfibrilador,EDUCACIÓN CE CPD Obispo San Patricio,"CALLE ABOGADO FEDERICO ORELLANA TOLEDANO, 4",-4.439094,36.702482,159
+desfibrilador_10484,desfibrilador,"EMPRESA COVEI, S.L.  (CONCESIONARIO IVECO) Planta baja","CARRETERA AZUCARERA-INTELHORCE, 78",-4.491739,36.693465,218
+desfibrilador_7004,desfibrilador,UMA Escuela Intantil (Vestibulo entrada modulo 1),"BULEVAR LOUIS PASTEUR, 23",-4.468126,36.716919,228
+desfibrilador_8308,desfibrilador,EMPRESA EMASA Peñon (Armario entrada edificio central),"CALLE PEZ ESPADA, 3",-4.332765,36.720707,3
+desfibrilador_65526,desfibrilador,UMA IHSM,"BULEVAR LOUIS PASTEUR, 49",-4.498064,36.719026,228
+desfibrilador_73927,desfibrilador,CULTURA MUSEO POMPIDOU,"PASEO DE LOS CURAS, 4",-4.413217,36.71937,71
+desfibrilador_13725,desfibrilador,CENTRO DE USOS MULTIPLES,"PLAZA NIÑA DE LOS PEINES, 1",-4.50071,36.666494,311
+desfibrilador_7138,desfibrilador,Centro Ciudadano Puerta Málaga (Pasillo),"CALLE DOLORES IBÁRRURI, 12",-4.463071,36.696703,363
+desfibrilador_7126,desfibrilador,"UMA GREEN RAY. Enfrente de la puerta principal de acceso al edificio, a mano derecha.","BULEVAR LOUIS PASTEUR, 47",-4.497104,36.718816,228
+desfibrilador_79638,desfibrilador,TOTEM C/ GRAN BRETAÑA,"CALLE GRAN BRETAÑA, 5",-4.490175,36.703815,210
+desfibrilador_80473,desfibrilador,PISTAS DEPORT. BURRITO,"CALLE VICENTE ALEIXANDRE, 8",-4.444117,36.699817,165
+desfibrilador_13729,desfibrilador,CENTRO CIUDADANO COLINAS DE TOQUERO,"CAMINO DE LOS ALMENDRALES, 12",-4.405815,36.735717,53
+desfibrilador_6826,desfibrilador,METRO Estación Andalucía Tech,"BULEVAR LOUIS PASTEUR, 48",-4.493969,36.718684,228
+desfibrilador_80085,desfibrilador,PROMALAGA CRUZ DE HUMILLADERO (CENTESIMAL),"CALLE FERNÁNDEZ FERMINA, 16",-4.442982,36.713358,135
+desfibrilador_13050,desfibrilador,CEIP SALVADOR RUEDA,"CALLE DONATO JIMÉNEZ, 8",-4.422057,36.739465,85
+desfibrilador_4022,desfibrilador,EMPRESA Vals Sport Churriana( recepción),"CALLE MAESTRO TOMÁS BRETÓN, 35",-4.502316,36.661806,310
+desfibrilador_14227,desfibrilador,BIBLIOTECA CRISTOBAL CUEVAS,"PLAZA DE EDUARDO DATO, 1",-4.436303,36.72958,518
+desfibrilador_13764,desfibrilador,CENTRO CIUDADANO LAS CASTAÑETAS,"CALLE REBUJINA, 18",-4.549702,36.708111,278
+desfibrilador_8311,desfibrilador,"EMPRESA EMASA (Edar Guadalhorce, garita de entrada, armario enfrente vigilante)","CARRETERA AZUCARERA-INTELHORCE, 1",-4.472877,36.683079,353
+desfibrilador_12605,desfibrilador,Ibis Málaga Centro Ciudad (recepción),"CALLE CERROJO, 1",-4.42643,36.720004,340
+desfibrilador_7165,desfibrilador,Centro Ciudadano Antonio Beltrán Lucena (Hall a la derecha),"CALLE JACOB, 22",-4.549029,36.727671,288
+desfibrilador_80437,desfibrilador,CEIP JULIO CARO BAROJA (CENTESIMAL),"CALLE CONDE LUCANOR, 2",-4.46084,36.669185,326
+desfibrilador_9092,desfibrilador,EMPRESA Banco Unicaja  (dependencias del Servicio Médico Eurocom),"CALLE MAURICIO MORO PARETO, 6",-4.434938,36.714679,152
+desfibrilador_3203,desfibrilador,Centro Servicios Sociales Puerto de la Torre (Recepción),"CALLE LARA CASTAÑEDA, 61",-4.48349,36.733268,249
+desfibrilador_74519,desfibrilador,"TOTEM (Praga,12)","CALLE PRAGA, 12",-4.544311,36.723392,286
+desfibrilador_13064,desfibrilador,Ilustre Colegio Oficial de Psicología de Andalucía Oriental - COPAO (SEDE MÁLAGA),"CALLE DEL DOCTOR MIGUEL DÍAZ RECIO, 28",-4.465009,36.72268,241
+desfibrilador_74513,desfibrilador,"TOTEM ( Avda. de la Luz, 13)","AVENIDA DE LA LUZ, 13",-4.45297,36.696729,179
+desfibrilador_14724,desfibrilador,CEMENTERIO-PARCEMASA,"CAMINO SANTA INÉS, 5",-4.534887,36.721198,280
+desfibrilador_7225,desfibrilador,CULTURA Casa de la Cultura Gerald Brenan (Hall),"CALLE TORREMOLINOS, 56",-4.504531,36.664845,312
+desfibrilador_80139,desfibrilador,MERCADO DE CARRANQUE (CENTESIMAL),"CALLE VIRGEN DE LA ESPERANZA, 18",-4.446127,36.716972,132
+desfibrilador_7139,desfibrilador,Centro Social de Mayores Puerta Blanca (Pasillo),"CALLE VIÑA DEL MAR, 6",-4.453989,36.691739,192
+desfibrilador_14184,desfibrilador,GESTRISAM,"AVENIDA DE SOR TERESA PRAT, 17",-4.440416,36.698684,338
+desfibrilador_79098,desfibrilador,EMPRESA CLUB DEPORTIVO NAGARE,"CAMINO DE SAN RAFAEL, 91",-4.452189,36.705141,146
+desfibrilador_10365,desfibrilador,"EMT, COCHERA","CAMINO DE SAN RAFAEL, 97",-4.453766,36.704173,203
+desfibrilador_11824,desfibrilador,EMT EN EL TALLER,"CAMINO DE SAN RAFAEL, 97",-4.453849,36.704203,203
+desfibrilador_9208,desfibrilador,"Parque Central Los Ruices (SEDE). (Edificio Taller, junto a Verificadores: puesto de control de acceso).","CAMINO MEDIO AMBIENTAL, 23",-4.501125,36.724335,355
+desfibrilador_9209,desfibrilador,Parque Central Los Ruices (SEDE). (GARITA DE VIGILANCIA ENTRADA- Puesto de control de acceso),"CAMINO MEDIO AMBIENTAL, 23",-4.501106,36.724354,355
+desfibrilador_74506,desfibrilador,Parque Central Los Ruices (SEDE). GARITA DE VIGILANCIA ENTRADA,"CAMINO MEDIO AMBIENTAL, 23",-4.500909,36.724369,355
+desfibrilador_80462,desfibrilador,PARQUE CENTRAL LIMASA (CENTESIMAL),"CAMINO MEDIO AMBIENTAL, 23",-4.500909,36.724369,355
+desfibrilador_4241,desfibrilador,CENTRO DE SALUD Puerta Blanca (espacio atención urgente),"AVENIDA DE GREGORIO DIEGO, 46",-4.449065,36.687993,198
+desfibrilador_3684,desfibrilador,CULTURA Museo Ruso (Recepción),"AVENIDA DE SOR TERESA PRAT, 15",-4.438452,36.699237,338
+desfibrilador_3755,desfibrilador,CULTURA Museo del Automovil (junto Taquilla),"AVENIDA DE SOR TERESA PRAT, 15",-4.438602,36.699853,338
+desfibrilador_3756,desfibrilador,Polo Digital (Promálaga) ( entrada ppal),"AVENIDA DE SOR TERESA PRAT, 15",-4.43962,36.699398,338
+desfibrilador_13128,desfibrilador,MUSEO DEL AUTOMOVIL( Recepción),"AVENIDA DE SOR TERESA PRAT, 15",-4.439565,36.699634,338
+desfibrilador_3766,desfibrilador,OMAC  Carretera Cádiz.( Entrada Dcha.),"AVENIDA DE SOR TERESA PRAT, 15",-4.439338,36.699764,338
+desfibrilador_7137,desfibrilador,Centro Ciudadano Francisco García Lozano (Sala de usos múltiples),"CALLE DE JULIO MATHIAS, 10",-4.415785,36.7284,66
+desfibrilador_6904,desfibrilador,ÁREA Cementerio - Parcemasa (Servicio control),"CAMINO SANTA INÉS, 89",-4.517661,36.722111,357
+desfibrilador_14344,desfibrilador,"TOTEM (CAMINO SAN RAFAEL, 7)","CAMINO DE SAN RAFAEL, 7",-4.442116,36.711174,140
+desfibrilador_11933,desfibrilador,"TOTEM (C/ Torremolinos, 31)","CALLE TORREMOLINOS, 31",-4.503895,36.665767,310
+desfibrilador_80042,desfibrilador,TOTEM ALAMEDA DE CAPUCHINOS,"ALAMEDA DE CAPUCHINOS, 27",-4.419753,36.730264,73
+desfibrilador_80559,desfibrilador,TOTEM AV LA PALMILLA,"AVENIDA DE LA PALMILLA, 18",-4.426623,36.738182,109
+desfibrilador_3214,desfibrilador,"Centro Ciudadano ""Valle Inclan"" Palma (Entrando a la Izquierda)","AVENIDA DE LA PALMILLA, 16",-4.42628,36.737926,109
+desfibrilador_3218,desfibrilador,ÁREA Servicios Operativos (Garita),"CAMINO DE SAN RAFAEL, 99",-4.454422,36.704176,203
+desfibrilador_14246,desfibrilador,MERCADO DEL CARMEN,"CALLE SENADOR FRANCISCO ROMÁN, 1",-4.429783,36.714126,153
+desfibrilador_12944,desfibrilador,EDUCACION CPD Nuestra Señora de la Victoria - Colegio Maristas,"PLAZA DE LA VICTORIA, 20",-4.414031,36.726514,58
+desfibrilador_3901,desfibrilador,CENTRO DE ENVEJECIMIENTO SALUDABLE,"PLAZA PEPITO VARGAS, 1",-4.430814,36.722183,122
+desfibrilador_4083,desfibrilador,EMPRESA Marina Club Mediterráneo.  Entrada,"PASEO DE LEVANTE, 2",-4.412546,36.708857,71
+desfibrilador_10566,desfibrilador,EMPRESA Vals Sport Ave María (Recepción),"AVENIDA DE SOR TERESA PRAT, 53",-4.442061,36.69617,176
+desfibrilador_13046,desfibrilador,EDUCACION ESCUELAS DEL AVE MARIA,"AVENIDA DE SOR TERESA PRAT, 51",-4.441783,36.696657,176
+desfibrilador_3988,desfibrilador,METRO Puesto de Control (Vestíbulo),"CAMINO SANTA INÉS, 1",-4.533713,36.720958,280
+desfibrilador_7140,desfibrilador,"Centro Ciudadano Tiro de Pichón "" Narda Alcantara"" (Hall a la derecha)","CALLE RÍO TÁVORA, 2",-4.453542,36.712234,138
+desfibrilador_9205,desfibrilador,Parque Central Los Ruices (SEDE). Los Ruices (CAM- Despacho de coordinadores.),"CAMINO MEDIO AMBIENTAL, 10",-4.503051,36.727316,522
+desfibrilador_9207,desfibrilador,"Centro Ambiental de Málaga Los Ruices (Entrada, dentro el edificio situado enfrente de garita de báscula junto a la puerta)","CAMINO MEDIO AMBIENTAL, 10",-4.503156,36.728634,522
+desfibrilador_12606,desfibrilador,Novotel Suites Málaga Centro (Recepción),"CALLE SAN JACINTO, 7",-4.427251,36.718784,340
+desfibrilador_3514,desfibrilador,UMA Facultad  Estudios Sociales y Comercio (Conserjería),"AVENIDA FRANCISCO TRUJILLO VILLANUEVA, 1",-4.49535,36.715254,228
+desfibrilador_3515,desfibrilador,UMA Facultad  Estudios Sociales y Comercio (Biblioteca),"AVENIDA FRANCISCO TRUJILLO VILLANUEVA, 1",-4.495923,36.715234,228
+,desfibrilador,Bus 717. Matrícula: 5967KRB. Línea:1. Actualizado el 08/12/2026 a las 15:33:11,,-4.463592,36.693077,190
+centro_deportivo_249,centro_deportivo,PISCINA MUNICIPAL CIUDAD JARDIN - VALSSPORT,"AVENIDA DE JACINTO BENAVENTE, 16",-4.424358,36.7508,86
+centro_deportivo_226,centro_deportivo,CENTRO DEPORTIVO EL PALO - DAVID LLOYD MÁLAGA,"AVENIDA DE JUAN SEBASTIÁN ELCANO, 131",-4.36703,36.72246,28
+centro_deportivo_111,centro_deportivo,CENTRO CIUDADANO Y DEPORTIVO TEATINOS - VALSSPORT,"CALLE MESONERO ROMANOS, 11",-4.460324,36.721631,267
+centro_deportivo_112,centro_deportivo,CENTRO DEPORTIVO EL CÓNSUL - VALSSPORT,"AVENIDA DE PARMÉNIDES, 6",-4.480078,36.722812,236
+centro_deportivo_206,centro_deportivo,"POLIDEPORTIVO MUNICIPAL LA TRINIDAD - FORUS DEPORTE, OCIO Y SALUD","CALLE MALASAÑA, 4",-4.427047,36.723549,122
+centro_deportivo_208,centro_deportivo,SKATEPARK MALAGA,"PARQUE DEL NORTE, 1",-4.446813,36.726042,124
+centro_deportivo_123,centro_deportivo,POLIDEPORTIVO FORUS MÁLAGA  EL TORCAL,"CALLE NIÑO DEL MUSEO, 3",-4.448658,36.699588,170
+centro_deportivo_95,centro_deportivo,"CENTRO DEPORTIVO CRUZ HUMILLADERO - FORUS DEPORTE, OCIO Y SALUD","CALLE CONDE DE GUADALHORCE, 17",-4.443043,36.71386,135
+centro_deportivo_232,centro_deportivo,CENTRO RAQUETA MÁLAGA INACUA (Cerrado temporalmente),"CALLE MARILYN MONROE, 3",-4.454595,36.680753,232
+centro_deportivo_247,centro_deportivo,CENTRO ACUÁTICO DE MÁLAGA INACUA,"CALLE MARILYN MONROE, 8",-4.454847,36.680771,201
+centro_deportivo_170,centro_deportivo,ESTADIO DE ATLETISMO,"CALLE MIGUEL DE MÉRIDA NICOLICH, 5",-4.459079,36.681364,201
+centro_deportivo_246,centro_deportivo,CLUB PINOS DEL LIMONAR,"CALLE LA ERA, 27",-4.403726,36.732801,53
+centro_deportivo_199,centro_deportivo,CENTRO DEPORTIVO HUELIN - GOFIT,"PASEO DE ANTONIO MACHADO, 52",-4.433236,36.705035,158
+centro_deportivo_173,centro_deportivo,CENTRO DEPORTIVO SEGALERVA - GOFit,"CALLE ACTRIZ ROSARIO PINO, 16",-4.423832,36.732129,78
+centro_deportivo_248,centro_deportivo,O2 CENTRO WELLNESS PERCHEL (CENTRO DEPORTIVO EL PERCHEL),"CALLE PLAZA DE TOROS VIEJA, 5",-4.427154,36.712179,155
+centro_deportivo_235,centro_deportivo,CENTRO DEPORTIVO CORTIJO ALTO,"CALLE HAMLET, 1",-4.458519,36.708948,205
+centro_deportivo_233,centro_deportivo,CENTRO DEPORTIVO CHURRIANA - VALSSPORT,"CALLE MAESTRO TOMÁS BRETÓN, 33",-4.502337,36.66175,310
+sede_wifi_25,sede_wifi,"Centro municipal socialcultural del Perchel ""La Serna"" (Distrito 1 Centro)",,-4.42964,36.71428,153
+sede_wifi_63,sede_wifi,Servicio de Calidad y Modernización - Centro Municipal de Formación (CMF) - Servicio de Atención Integral a la Ciudadanía (SAIC),,-4.42513,36.72566,69
+sede_wifi_65,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Bailén-Miraflores,,-4.43602,36.72845,518
+sede_wifi_83,sede_wifi,Edificio Tabacalera - Módulo 1. O.A. Gestión Tributaria,,-4.44032,36.69857,338
+sede_wifi_89,sede_wifi,Museo Casa Natal Picasso,,-4.41766,36.72399,68
+sede_wifi_106,sede_wifi,Archivo Municipal,,-4.42317,36.71718,72
+sede_wifi_107,sede_wifi,"Biblioteca Pública Municipal ""Jorge Guillén"" (Perchel)",,-4.42965,36.71499,153
+sede_wifi_109,sede_wifi,"Biblioteca Pública Municipal ""Emilio Prados"" (Palo)",,-4.35636,36.72088,16
+sede_wifi_110,sede_wifi,"Biblioteca Pública Municipal ""Miguel de Cervantes"" (Bailén-Las Chapas)",,-4.43714,36.72151,160
+sede_wifi_111,sede_wifi,"Biblioteca Pública Municipal ""Alberto Jiménez Fraud"" (Palma-Palmilla)",,-4.429,36.73944,378
+sede_wifi_112,sede_wifi,"Biblioteca Pública Municipal ""Dámaso Alonso"" (Jardín de Málaga)",,-4.41749,36.74924,97
+sede_wifi_113,sede_wifi,"Biblioteca Pública Municipal ""Francisco de Quevedo"" (La Luz)",,-4.45295,36.69608,179
+sede_wifi_114,sede_wifi,"Biblioteca Pública Municipal ""Francisco Guillén Robles"" (Santa Paula)",,-4.44566,36.6908,188
+sede_wifi_115,sede_wifi,"Biblioteca Pública Municipal ""Narciso Díaz de Escovar"" (El Torcal)",,-4.4489,36.70065,170
+sede_wifi_116,sede_wifi,"Biblioteca Pública Municipal ""Manuel Altolaguirre"" (Cruz)",,-4.4378,36.71351,134
+sede_wifi_117,sede_wifi,"Biblioteca Pública Municipal ""María Zambrano"" (Huelin)",,-4.43762,36.70153,159
+sede_wifi_118,sede_wifi,"Biblioteca Pública Municipal ""José Moreno Villa"" (Churriana)",,-4.50034,36.66524,311
+sede_wifi_119,sede_wifi,"Biblioteca Pública Municipal ""José María Hinojosa"" (Colonia Santa Inés)",,-4.46807,36.72543,244
+sede_wifi_120,sede_wifi,"Biblioteca Pública Municipal ""Vicente Espinel"" (Puerto de la Torre)",,-4.48418,36.73581,251
+sede_wifi_121,sede_wifi,"Biblioteca Pública Municipal ""Serafín Estébanez Calderón"" (Santa Rosalía)",,-4.56836,36.73248,294
+sede_wifi_122,sede_wifi,"Biblioteca Pública Municipal ""Jorge Luis Borges"" (Campanillas)",,-4.54515,36.72789,287
+sede_wifi_129,sede_wifi,Museo del Patrimonio Municipal (MUPAM),,-4.41243,36.72113,63
+sede_wifi_130,sede_wifi,Alcazaba,,-4.41715,36.72062,70
+sede_wifi_189,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Centro,,-4.42604,36.72102,340
+sede_wifi_190,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Este,,-4.35827,36.71953,16
+sede_wifi_191,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Ciudad Jardín,,-4.41798,36.7443,92
+sede_wifi_192,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Palma-Palmilla,,-4.42793,36.7427,104
+sede_wifi_193,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Cruz de Humilladero,,-4.44091,36.71361,135
+sede_wifi_194,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Carretera de Cádiz,,-4.45643,36.69522,193
+sede_wifi_195,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Churriana,,-4.50374,36.66226,310
+sede_wifi_196,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Campanillas,,-4.53672,36.72304,284
+sede_wifi_197,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Puerto de la Torre.,,-4.48352,36.73325,249
+sede_wifi_234,sede_wifi,"Escuela Municipal Infantil ""Colores de Málaga""",,-4.41539,36.72722,66
+sede_wifi_236,sede_wifi,Centro Municipal de Acogida,,-4.43021,36.70844,156
+sede_wifi_261,sede_wifi,"Biblioteca Pública Municipal ""Salvador Rueda"" (Ciudad Jardín)",,-4.42353,36.73876,86
+sede_wifi_276,sede_wifi,Centro de Atención al Cliente (EMT),,-4.42328,36.71725,72
+sede_wifi_283,sede_wifi,Oficina Municipal de Turismo - Central (Área de Turismo),,-4.42068,36.71751,72
+sede_wifi_286,sede_wifi,Centro de Arte Contemporáneo de Málaga (CAC Málaga),,-4.42553,36.71449,72
+sede_wifi_330,sede_wifi,Ayuntamiento de Málaga (Casa Consistorial),,-4.41493,36.72014,72
+sede_wifi_334,sede_wifi,ÁREA DE DERECHOS SOCIALES,,-4.43936,36.69792,338
+sede_wifi_345,sede_wifi,,,-4.43863,36.69766,338
+sede_wifi_414,sede_wifi,Delegación de DISTRITO 1 - CENTRO,,-4.40966,36.72067,64
+sede_wifi_415,sede_wifi,Junta Municipal de Distrito 1 - Málaga Centro - OMAC,,-4.41764,36.72426,68
+sede_wifi_417,sede_wifi,Junta Municipal de Distrito 10 - Puerto de la Torre - OMAC,,-4.48279,36.73544,259
+sede_wifi_421,sede_wifi,Junta Municipal de Distrito 3 - Ciudad Jardín - OMAC,,-4.41749,36.74924,97
+sede_wifi_423,sede_wifi,Junta Municipal de Distrito 4 - Bailén-Miraflores - OMAC,,-4.43869,36.72159,160
+sede_wifi_425,sede_wifi,Junta Municipal de Distrito 5 - Palma-Palmilla - OMAC,,-4.42802,36.73932,378
+sede_wifi_427,sede_wifi,Junta Municipal de Distrito - 6 Cruz Del Humilladero - OMAC,,-4.44199,36.71346,135
+sede_wifi_429,sede_wifi,Junta Municipal de Distrito 7 - Carretera de Cádiz - OMAC,,-4.43779,36.70248,159
+sede_wifi_431,sede_wifi,Junta Municipal de Distrito - 8 Churriana - OMAC,,-4.5028,36.66916,312
+sede_wifi_433,sede_wifi,Junta Municipal de Distrito 9 - Campanillas - OMAC,,-4.54487,36.72773,287
+sede_wifi_472,sede_wifi,"Área de COMERCIO, GESTIÓN DE LA VÍA PÚBLICA Y FOMENTO DE LA ACTIVIDAD EMPRESARIAL",,-4.4119,36.72042,64
+sede_wifi_475,sede_wifi,"EMPRESA MALAGUEÑA DE TRANSPORTES, S.A.M. (EMT)",,-4.45385,36.7042,203
+sede_wifi_479,sede_wifi,"PROMÁLAGA - EMPRESA MUNICIPAL DE INICIATIVAS Y ACTIVIDADES EMPRESARIALES DE MÁLAGA, S.A.",,-4.41635,36.7225,58
+sede_wifi_587,sede_wifi,O.A. GESTION TRIBUTARIA - Servicio de Inspección Tributaria (Tabacalera),,-4.44002,36.6985,338
+sede_wifi_602,sede_wifi,INSTITUTO MUNICIPAL DE LA VIVIENDA (IMV),,-4.45697,36.71697,150
+sede_wifi_605,sede_wifi,IMFE: Instituto Municipal para la Formación y el Empleo,,-4.54782,36.73616,290
+sede_wifi_619,sede_wifi,Centro de Información y Asesoramiento Juvenil. Área de Juventud,,-4.43308,36.71298,142
+sede_wifi_674,sede_wifi,Servicio de PARQUES Y JARDINES,,-4.41496,36.74909,97
+sede_wifi_692,sede_wifi,Servicio de PROTECCIÓN CIVIL,,-4.42533,36.72591,69
+sede_wifi_1015,sede_wifi,Oficina Municipal de Atención a la Ciudadanía (Cruz de Humilladero),,-4.44199,36.71346,135
+sede_wifi_1176,sede_wifi,HOTEL EUROSTARS MALAGA,,-4.4325,36.71007,157
+sede_wifi_1193,sede_wifi,Teatro Cervantes de Málaga S.A.,,-4.41837,36.72472,68
+sede_wifi_1252,sede_wifi,Centro Municipal de Emergencias (C.M.E.),,-4.39987,36.7337,43
+sede_wifi_1263,sede_wifi,Centro Municipal de Atención a Infancia y Familia,,-4.42988,36.70877,156
+sede_wifi_1653,sede_wifi,Casa del Jardinero,,-4.41649,36.71971,72
+sede_wifi_1888,sede_wifi,Oficina Municipal de Atención a la Ciudadanía (Ciudad Jardín),,-4.41749,36.74924,97
+sede_wifi_1891,sede_wifi,Junta Municipal de Distrito 2 - Málaga Este - OMAC,,-4.35899,36.72145,16
+sede_wifi_1907,sede_wifi,Oficina Municipal de Atención a la Ciudadanía (Campanillas),,-4.54487,36.72773,287
+sede_wifi_1929,sede_wifi,Observatorio de Medio Ambiente Urbano de Málaga (OMAU),,-4.38344,36.72321,36
+sede_wifi_1943,sede_wifi,Oficina Municipal de Atención a la Ciudadanía (Bailén-Miraflores),,-4.437,36.72151,121
+sede_wifi_1950,sede_wifi,Oficina Municipal de Atención a la Ciudadanía (Puerto de la Torre),,-4.48157,36.73696,251
+sede_wifi_1951,sede_wifi,Oficina Municipal de Atención a la Ciudadanía (Málaga Centro),,-4.41752,36.72424,58
+sede_wifi_1975,sede_wifi,Oficina Municipal de Atención a la Ciudadanía (Carretera de Cádiz),,-4.43714,36.70204,159
+sede_wifi_1976,sede_wifi,Oficina Municipal de Atención a la Ciudadanía (Palma-Palmilla),,-4.42802,36.73932,378
+sede_wifi_2026,sede_wifi,Centro Ciudadano Adolfo Cervantes,,-4.44887,36.70269,167
+sede_wifi_2770,sede_wifi,La Caja Blanca,,-4.47494,36.72664,248
+sede_wifi_3011,sede_wifi,"Biblioteca Pública Municipal ""Cristóbal Cuevas"" (Bailén-Miraflores)",,-4.4363,36.72958,518
+sede_wifi_3050,sede_wifi,Centro de Recursos Asociativos,,-4.3779,36.72166,30
+sede_wifi_3493,sede_wifi,Centro Ciudadano Valle Inclán,,-4.42714,36.73683,109
+sede_wifi_4079,sede_wifi,"Biblioteca Pública Municipal ""Bernabé Fernández-Canivell""(Pedregalejo)",,-4.37455,36.72164,30
+sede_wifi_6368,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Teatinos-Universidad,,-4.46486,36.7225,241
+sede_wifi_10828,sede_wifi,Sede de la Junta Municipal de Distrito 11 Teatinos-Universidad,,-4.41642,36.71887,72
+sede_wifi_11209,sede_wifi,Sala de Estudios: Cápsula La Caja Blanca,,-4.41642,36.71887,72
+sede_wifi_11210,sede_wifi,Sala de Estudios: Cápsula Nocturna Polo Digital,,-4.41642,36.71887,72
+sede_wifi_1905,sede_wifi,Oficina Municipal de Atención a la Ciudadanía (Churriana),,-4.5028,36.66916,312
+sede_wifi_11208,sede_wifi,Sala de Estudios: Cápsula Estación de Autobuses,,-4.41642,36.71887,72
+parque_canino_3603,parque_canino,Playa canina Arroyo Totalán,"CARRETERA DE ALMERÍA LA ARAÑA, 93",-4.316393,36.71291,1
+parque_canino_3601,parque_canino,Parque canino San Miguel,"CALLE ALBÉNIZ, 43",-4.417322,36.735189,90
+parque_canino_3617,parque_canino,Parque canino Cortijo Alto,"CALLE PIERROT, 27",-4.465967,36.712349,205
+parque_canino_3604,parque_canino,Parque canino Parque del Norte,"CALLE LA ARGENTINITA, 3",-4.44677,36.724921,124
+parque_canino_3610,parque_canino,Parque canino Parque Lineal,"CALLE FAUSTO, 1",-4.54985,36.730205,288
+parque_canino_3612,parque_canino,Parque canino Parque Litoral,"CALLE LEXICÓGRAFA MARÍA MOLINER, 1",-4.459459,36.685422,360
+parque_canino_3602,parque_canino,Parque canino Parque El Morlaco,"CAMINO DE LA DESVIACIÓN, 7",-4.384851,36.72276,37
+parque_canino_3613,parque_canino,Parque canino Parque de María Luisa,"CALLE HORACIO QUIROGA, 5",-4.459329,36.694729,193
+parque_canino_3606,parque_canino,Escuela canina municipal (Quercus),"CALLE DE ORTEGA DE PRADOS, 61",-4.456491,36.720036,150
+parque_canino_3607,parque_canino,Parque canino La Unión,"CALLE POETA MUÑOZ ROJAS, 12",-4.436727,36.710552,141
+parque_canino_3611,parque_canino,Parque canino Soliva,"CALLE CATEDRÁTICO CRISTÓBAL CUEVAS, 21",-4.495421,36.724922,522
+parque_canino_10505,parque_canino,Parque canino Huerta Nueva,"CALLE MARÍA DE ZAYAS Y SOTOMAYOR, 1",-4.422577,36.75337,100
+parque_canino_10585,parque_canino,Parque canino Parque Andrés Jiménez Díaz,"CALLE PLAUTO, 1",-4.485795,36.737253,250
+parque_canino_3615,parque_canino,Parque canino Portales del Popo (Churriana),"CALLE PORTALES DEL POPO, 2",-4.503415,36.670469,312
+parque_canino_10584,parque_canino,Parque canino Guadalmar,"CALLE GUADALHORCE, 20",-4.459657,36.669243,326
+parque_canino_3609,parque_canino,Parque canino Parque de Huelin,"PASEO DE ANTONIO MACHADO, 46",-4.431656,36.705603,158
+parque_canino_3618,parque_canino,Parque canino Parque de los Angeles,"AVENIDA DE SIMÓN BOLÍVAR, 22",-4.433898,36.73267,110
+parque_canino_3614,parque_canino,Área de esparcimiento canino de Churriana,"CALLE JULIO CARO BAROJA, 13",-4.49761,36.665122,368
+parque_canino_3608,parque_canino,Parque canino Parque del Oeste,"CALLE FRANCISCO PADILLA, 1",-4.446328,36.692586,181
+parque_canino_3616,parque_canino,Parque canino Finca la Palma,"CALLE DE CARMEN LAFORET, 4",-4.472531,36.723105,238
+parque_canino_3605,parque_canino,Parque canino Miraflores,"CALLE MERO, 18",-4.441392,36.731091,115
+parque_canino_4081,parque_canino,Zona esparcimiento canino Puerta de Málaga,"CALLE DOLORES IBÁRRURI, 47",-4.464631,36.693064,190
