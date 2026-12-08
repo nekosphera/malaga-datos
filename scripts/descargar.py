@@ -103,16 +103,28 @@ poblacion["edad_media"] = poblacion.edad_media.round(1)
 guardar(poblacion, "poblacion_barrio")
 
 # ---------- 4. Incidencias en la vía pública (GECOR + Málaga Funciona) ----------
-partes = []
+# Los CSV de origen mezclan ";" y "," como separador y a veces comillas: se leen con una expresión regular
+import re
+PATRON = re.compile(
+    r'^(?P<CODIGO>[^;,]+)[;,](?P<FECHA_REGISTRO>\d{4}-\d\d-\d\d[ \d:.]*)[;,]'
+    r'(?P<FECHA_RESOLUCION>\d{4}-\d\d-\d\d[ \d:.]*)[;,](?P<PRIORIDAD>[^;,]*)[;,](?P<DIRECCION>.*?)[;,]'
+    r'(?P<LONGITUD>\d{5,6}(?:\.\d+)?)[;,](?P<LATITUD>\d{7}(?:\.\d+)?)[;,](?P<RESTO>.*)$')
+filas, descartadas = [], 0
 for anio in (2025, 2026):
     raw = bajar(R + f"urbanismoEInfraestructura/GECOR/{anio}.csv").decode("utf-8", "replace")
-    sep = ";" if raw.splitlines()[0].count(";") > raw.splitlines()[0].count(",") else ","
-    g = pd.read_csv(io.StringIO(raw), sep=sep, dtype=str, on_bad_lines="skip", engine="python")
-    g.columns = [c.strip().strip('"') for c in g.columns]
-    partes.append(g[["CODIGO", "FECHA_REGISTRO", "FECHA_RESOLUCION", "PRIORIDAD", "DIRECCION",
-                     "LONGITUD", "LATITUD", "TIPO", "RESPONSABLE"]])
-    print(f"GECOR {anio}: {len(g)} filas leídas")
-g = pd.concat(partes, ignore_index=True)
+    for linea in raw.splitlines()[1:]:
+        m = PATRON.match(linea.replace('"', "").rstrip(",;"))
+        if not m:
+            descartadas += 1
+            continue
+        f = m.groupdict()
+        resto = f.pop("RESTO")
+        corte = max(resto.rfind(";"), resto.rfind(","))
+        f["TIPO"], f["RESPONSABLE"] = (resto[:corte], resto[corte + 1:]) if corte > 0 else (resto, "")
+        filas.append(f)
+    print(f"GECOR {anio}: {len(raw.splitlines()) - 1} líneas")
+print(f"Incidencias leídas: {len(filas)} · descartadas por formato: {descartadas}")
+g = pd.DataFrame(filas)
 g = g.apply(texto)
 lon, lat = lonlat(g.LONGITUD, g.LATITUD)
 incidencias = pd.DataFrame({
@@ -162,7 +174,10 @@ for tipo, (url, c_id, c_nom, c_dir, c_geo) in fuentes.items():
         "barrio_id": ubicar(pd.Series(x), pd.Series(y)),
     }))
     print(f"{tipo}: {len(e)} (columnas: {list(e.columns)[:8]}…)")
-equipamientos = pd.concat(eq, ignore_index=True).drop_duplicates("equipamiento_id")
+equipamientos = pd.concat(eq, ignore_index=True).drop_duplicates()
+# Algún origen repite identificador para elementos distintos: se numeran para que la clave sea única
+rep = equipamientos.groupby("equipamiento_id").cumcount()
+equipamientos.loc[rep > 0, "equipamiento_id"] += "_" + rep[rep > 0].astype(str)
 guardar(equipamientos, "equipamientos")
 
 # ---------- Resumen de calidad del cruce ----------
