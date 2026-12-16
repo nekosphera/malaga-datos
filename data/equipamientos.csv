@@ -63,6 +63,7 @@ desfibrilador_12484,desfibrilador,"TOTEM ( Jose Calderón,40)","CALLE JOSÉ CALD
 desfibrilador_80560,desfibrilador,TOTEM JOSÉ CALDERON,"CALLE JOSÉ CALDERÓN, 4",-4.536548,36.722234,284
 desfibrilador_4041,desfibrilador,EMPRESA Gimnasio Vals Sport Teatinos (Recepción),"CALLE MESONERO ROMANOS, 11",-4.460218,36.721418,267
 desfibrilador_12404,desfibrilador,EDUCACION Colegio Fundación Sagrada Familia,"AVENIDA DE SANTIAGO RAMÓN Y CAJAL, 41",-4.423288,36.743321,94
+desfibrilador_6663,desfibrilador,TOTEM (Plaza de la Merced),"PLAZA DE LA MERCED, 16",-4.417618,36.723712,68
 desfibrilador_80034,desfibrilador,IES CIUDAD JARDIN (secretaría),"CALLE JEREZ PERCHET, 36",-4.417432,36.746662,96
 desfibrilador_3723,desfibrilador,"OMAC  Teatinos (entrada, junto conserjería)","CALLE DIEGO LÓPEZ DE ZÚÑIGA, 12",-4.468505,36.722906,239
 desfibrilador_12367,desfibrilador,TOTEM (Avda. Jane Bowles),"AVENIDA DE JANE BOWLES, 16",-4.426184,36.746545,103
@@ -110,7 +111,6 @@ desfibrilador_10219,desfibrilador,EDUCACION CE IES Politécnico Jesús Marín (S
 desfibrilador_12326,desfibrilador,"TOTEM (Avda. Santiago Ramón y Cajal,69)","AVENIDA DE SANTIAGO RAMÓN Y CAJAL, 69",-4.423051,36.744916,94
 desfibrilador_3221,desfibrilador,ÁREA ESPAM (Recepción a la izquierda),"AVENIDA DE SANTIAGO RAMÓN Y CAJAL, 105",-4.422804,36.746599,86
 desfibrilador_73824,desfibrilador,EMPRESA MEDICAL CENTER LA MALAGUETA SL,"CALLE FARO, 2",-4.411807,36.717546,64
-desfibrilador_79816,desfibrilador,"TOTEM EL PALO (Arquitecto Eduardo Esteve, 9)","CALLE ARQUITECTO EDUARDO ESTEVE, 9",-4.362976,36.72012,21
 desfibrilador_3752,desfibrilador,CULTURA Teatro Cervantes. Entrada principal,"CALLE RAMOS MARÍN, 1",-4.418774,36.724648,68
 desfibrilador_3686,desfibrilador,Mercado Churriana (Entrando a la derecha),"PLAZA MAYOR, 1",-4.503888,36.66837,312
 desfibrilador_7244,desfibrilador,Centro Ciudadano 26 de Febrero (Recepción),"CALLE FRANCISCO CARTER, 15",-4.429079,36.742128,106
@@ -130,6 +130,7 @@ desfibrilador_3687,desfibrilador,OMAC Cruz de Humilladero,"CALLE CONDE DE GUADAL
 desfibrilador_12904,desfibrilador,EDUCACION Colegio Europa (PABELLON SECRETARIA),"CALLE LOPE DE RUEDA, 181",-4.492474,36.746561,258
 desfibrilador_7144,desfibrilador,Centro Social La Asunción. (Hall),"CALLE ALOZAINA, 13",-4.447531,36.709911,147
 desfibrilador_12024,desfibrilador,CENTRO SOCIAL CARITAS (Barracones Universitarios),"CALLE DEL PADRE MONDÉJAR, 1",-4.419776,36.72729,66
+desfibrilador_6944,desfibrilador,Caseta de Control PTA (Planta baja),"AVENIDA DE JUAN LÓPEZ DE PEÑALVER, 1",-4.550639,36.732592,290
 desfibrilador_8544,desfibrilador,EMPRESA GARUM MOTOR SL (junto despacho de jefe de ventas),"AVENIDA DE JUAN XXIII, 33",-4.444339,36.708486,146
 desfibrilador_65524,desfibrilador,CP ILUSTRE COLEGIO OFICIAL DE VETERINARIOS DE MALAGA,"PASAJE ESPERANTO, 1",-4.434215,36.718926,133
 desfibrilador_12764,desfibrilador,CENTRO CIUDADANO PORTADA ALTA,"CALLE ARCHIDONA, 23",-4.453084,36.717281,131
@@ -160,7 +161,6 @@ desfibrilador_79348,desfibrilador,Hospital Vithas Parque San Antonio,"AVENIDA DE
 desfibrilador_7247,desfibrilador,Centro Ciudadano La Mosca (Hall),"CALLE CONDE DE LAS NAVAS, 56",-4.370672,36.73002,25
 desfibrilador_6641,desfibrilador,"EMPRESA Plaza Mayor Shopping S.A.U (Plaza Jazmínes, junto ascensores)","CALLE ALFONSO PONCE DE LEÓN, 4",-4.478657,36.656815,367
 desfibrilador_80134,desfibrilador,HABITEC (CENTESIMAL),"CALLE MARÍA CURIE, 22",-4.547365,36.736311,290
-desfibrilador_6944,desfibrilador,Caseta de Control PTA (Planta baja),"AVENIDA DE JUAN LÓPEZ DE PEÑALVER, 1",-4.550639,36.732592,290
 desfibrilador_6721,desfibrilador,"EMPRESA ANOVO IBÉRICA MADRID, S.L.U. (En  zona de oficinas junto al Servicio Médico)","AVENIDA DE JUAN LÓPEZ DE PEÑALVER, 4",-4.550588,36.733009,290
 desfibrilador_8184,desfibrilador,EMPRESA Belife Wellness Center  (Sala fitness-pasillo piscina cubierta),"CALLE MARÍA CURIE, 30",-4.547709,36.738903,290
 desfibrilador_81152,desfibrilador,Campo de fútbol de Campanillas,"CALLE JOAQUÍN DICENTA, 4",-4.547415,36.729905,287
@@ -194,7 +194,6 @@ desfibrilador_7824,desfibrilador,TOTEM (C/ Granada nº26),"CALLE GRANADA, 26",-4
 desfibrilador_74518,desfibrilador,"TOTEM (Emilio Zola, 24)","CALLE EMILIO ZOLA, 24",-4.483544,36.734769,259
 desfibrilador_3646,desfibrilador,CULTURA Alcazaba (Recepción),"CALLE ALCAZABILLA, 2",-4.417014,36.7206,70
 desfibrilador_3210,desfibrilador,CULTURA Fundación Picasso (Recepción),"PLAZA DE LA MERCED, 15",-4.417622,36.724059,68
-desfibrilador_6663,desfibrilador,TOTEM (Plaza de la Merced),"PLAZA DE LA MERCED, 16",-4.417618,36.723712,68
 desfibrilador_3205,desfibrilador,"BIBLIOTECA ""Francisco de Quevedo""  Bda. La Luz (Junto a sala ordenadores)","PLAZA DE LA LUZ, 1",-4.453075,36.696185,179
 desfibrilador_11638,desfibrilador,CENTRO CIUDADANOS SAN CARLOS LITORAL,"CALLE DE FRANCISCO DE SALINAS, 6",-4.443754,36.690755,189
 desfibrilador_6824,desfibrilador,METRO Estación Paraninfo,"AVENIDA DOLORES RODRÍGUEZ DE ARAGÓN, 13",-4.488594,36.717609,228
@@ -224,7 +223,6 @@ desfibrilador_3965,desfibrilador,CULTURA CC María Victoria Atencia (conserjerí
 desfibrilador_3225,desfibrilador,OMAC Puerto de la Torre (Recepción),"CALLE VÍCTOR HUGO, 1",-4.481565,36.736959,251
 desfibrilador_10567,desfibrilador,EMPRESA Vals Sport Cónsul,"CALLE DE SÓFOCLES, 11",-4.480723,36.722417,236
 desfibrilador_13049,desfibrilador,EDUCACION CEIP VICENTE ALEIXANDRE(Consejería),"CAMINO DE LA TÉRMICA, 21",-4.447193,36.688666,191
-desfibrilador_13052,desfibrilador,RESIDENCIA ESCOLAR LA ROSALEDA (Entrando a la derecha),"AVENIDA DE LUIS BUÑUEL, 8",-4.428697,36.73324,109
 desfibrilador_4184,desfibrilador,METRO Estación de Carranque. (Vestíbulo),"CALLE VIRGEN DE LA CABEZA, 2",-4.449235,36.718714,151
 desfibrilador_3764,desfibrilador,Instituto Municipal de la Vivienda. Entrada edificio,"CALLE DE SAINT-EXUPÉRY, 22",-4.457235,36.717168,150
 desfibrilador_12324,desfibrilador,"TOTEM (Avda. Ntra. Sra. de las Guías,2)","AVENIDA DE NUESTRA SEÑORA DE LAS GUÍAS, 2",-4.421433,36.737773,85
@@ -256,6 +254,7 @@ desfibrilador_3947,desfibrilador,EDUCACIÓN CE Diocesano Santa Rosa de Lima (Con
 desfibrilador_79065,desfibrilador,EMPRESA ENJOY WELLNES,"CALLE ARGÉNTEA, 13",-4.445015,36.721188,113
 desfibrilador_3634,desfibrilador,C. DEPORTIVO Estadio Atletismo Ciudad de Málaga (recepcion),"CALLE MIGUEL DE MÉRIDA NICOLICH, 2",-4.458689,36.680434,201
 desfibrilador_8454,desfibrilador,C. Deportivo  MARTÍN CARPENA(recepción),"CALLE MIGUEL DE MÉRIDA NICOLICH, 2",-4.459771,36.682335,201
+desfibrilador_13052,desfibrilador,RESIDENCIA ESCOLAR LA ROSALEDA (Entrando a la derecha),"AVENIDA DE LUIS BUÑUEL, 8",-4.428697,36.73324,109
 desfibrilador_13504,desfibrilador,EDUCACION IES LA ROSALEDA(junto a la Conserjería),"AVENIDA DE LUIS BUÑUEL, 8",-4.430033,36.733797,109
 desfibrilador_3963,desfibrilador,CENTRO SOCIAL La Noria (conserjería),"AVENIDA DEL ARROYO DE LOS ÁNGELES, 50",-4.431266,36.728885,112
 desfibrilador_3517,desfibrilador,UMA Facultad de Ciencias Económicas y Empresariales (Entrada),"CALLE EJIDO, 6",-4.417907,36.727907,66
@@ -607,9 +606,9 @@ sede_wifi_3493,sede_wifi,Centro Ciudadano Valle Inclán,,-4.42714,36.73683,109
 sede_wifi_4079,sede_wifi,"Biblioteca Pública Municipal ""Bernabé Fernández-Canivell""(Pedregalejo)",,-4.37455,36.72164,30
 sede_wifi_6368,sede_wifi,Centro de Servicios Sociales Comunitarios Distrito Teatinos-Universidad,,-4.46486,36.7225,241
 sede_wifi_10828,sede_wifi,Sede de la Junta Municipal de Distrito 11 Teatinos-Universidad,,-4.41642,36.71887,72
+sede_wifi_11208,sede_wifi,Sala de Estudios: Cápsula Estación de Autobuses,,-4.41642,36.71887,72
 sede_wifi_11209,sede_wifi,Sala de Estudios: Cápsula La Caja Blanca,,-4.41642,36.71887,72
 sede_wifi_11210,sede_wifi,Sala de Estudios: Cápsula Nocturna Polo Digital,,-4.41642,36.71887,72
-sede_wifi_11208,sede_wifi,Sala de Estudios: Cápsula Estación de Autobuses,,-4.41642,36.71887,72
 parque_canino_3603,parque_canino,Playa canina Arroyo Totalán,"CARRETERA DE ALMERÍA LA ARAÑA, 93",-4.316393,36.71291,1
 parque_canino_3601,parque_canino,Parque canino San Miguel,"CALLE ALBÉNIZ, 43",-4.417322,36.735189,90
 parque_canino_3617,parque_canino,Parque canino Cortijo Alto,"CALLE PIERROT, 27",-4.465967,36.712349,205
