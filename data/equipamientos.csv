@@ -112,6 +112,7 @@ desfibrilador_7228,desfibrilador,Centro Ciudadano Victoria Kent (Recepción),"CA
 desfibrilador_12044,desfibrilador,CENTRO CIUDADANOS OLIAS,"CALLE LA SINFONÍA, 8",-4.320081,36.770589,343
 desfibrilador_3650,desfibrilador,Mercado Ciudad Jardín (entrada C/ Emilio Tuiller),"CALLE EMILIO THUILLIER, 101",-4.421964,36.746377,86
 desfibrilador_73824,desfibrilador,EMPRESA MEDICAL CENTER LA MALAGUETA SL,"CALLE FARO, 2",-4.411807,36.717546,64
+desfibrilador_79816,desfibrilador,"TOTEM EL PALO (Arquitecto Eduardo Esteve, 9)","CALLE ARQUITECTO EDUARDO ESTEVE, 9",-4.362976,36.72012,21
 desfibrilador_3686,desfibrilador,Mercado Churriana (Entrando a la derecha),"PLAZA MAYOR, 1",-4.503888,36.66837,312
 desfibrilador_7244,desfibrilador,Centro Ciudadano 26 de Febrero (Recepción),"CALLE FRANCISCO CARTER, 15",-4.429079,36.742128,106
 desfibrilador_3752,desfibrilador,CULTURA Teatro Cervantes. Entrada principal,"CALLE RAMOS MARÍN, 1",-4.418774,36.724648,68
@@ -158,8 +159,8 @@ desfibrilador_74511,desfibrilador,TOTEM ( Plaza de Pio XII),"PLAZA DE PÍO XII, 
 desfibrilador_4223,desfibrilador,CENTRO DE SALUD Capuchinos - Salud Mental Guadalmedina ( entrada),"CALLE PEINADO, 9",-4.422806,36.731175,78
 desfibrilador_11804,desfibrilador,TOTEM (C/ Horno 12),"CALLE HORNO, 12",-4.42394,36.720863,70
 desfibrilador_4101,desfibrilador,EMPRESA EMBARBA SA,"AVENIDA DE VELÁZQUEZ, 327",-4.47612,36.674428,323
-desfibrilador_7226,desfibrilador,CULTURA Centro Cultural Vecinal San Julián (Hall),"CAMINO GUADALMAR A LA LOMA, 24",-4.471924,36.668133,325
 desfibrilador_12366,desfibrilador,TOTEM ( Parque de Huelin),"PARQUE DE HUELIN, 1",-4.433141,36.705431,158
+desfibrilador_7226,desfibrilador,CULTURA Centro Cultural Vecinal San Julián (Hall),"CAMINO GUADALMAR A LA LOMA, 24",-4.471924,36.668133,325
 desfibrilador_6641,desfibrilador,"EMPRESA Plaza Mayor Shopping S.A.U (Plaza Jazmínes, junto ascensores)","CALLE ALFONSO PONCE DE LEÓN, 4",-4.478657,36.656815,367
 desfibrilador_80134,desfibrilador,HABITEC (CENTESIMAL),"CALLE MARÍA CURIE, 22",-4.547365,36.736311,290
 desfibrilador_6944,desfibrilador,Caseta de Control PTA (Planta baja),"AVENIDA DE JUAN LÓPEZ DE PEÑALVER, 1",-4.550639,36.732592,290
@@ -191,7 +192,6 @@ desfibrilador_3520,desfibrilador,UMA Facultades Turismo y CC. De la Comunicació
 desfibrilador_3186,desfibrilador,ÁREA CEMI (Módulo 4. Pasillo a la derecha),"CALLE CONCEJAL MUÑOZ CERVÁN, 3",-4.438879,36.69793,338
 desfibrilador_3626,desfibrilador,ÁREA Derechos Sociales ( Servicios Centrales) Entrada,"CALLE CONCEJAL MUÑOZ CERVÁN, 3",-4.439358,36.698192,338
 desfibrilador_80052,desfibrilador,TOTEM (AVDA IMPERIO ARGENTINA 14),"AVENIDA IMPERIO ARGENTINA, 14",-4.453381,36.68197,361
-desfibrilador_79856,desfibrilador,Asociación Deportiva Club Tenis de Mesa,"CALLE ALCALDE JOSÉ HERNÁNDEZ, 4",-4.420359,36.746182,91
 desfibrilador_3983,desfibrilador,METRO Estación La Luz-La Paz. (Vestíbulo),"AVENIDA DE VELÁZQUEZ, 64",-4.451545,36.695526,179
 desfibrilador_7227,desfibrilador,Centro Social de Mayores Miraflores (Hall),"CALLE GAZULES, 8",-4.439651,36.728572,114
 desfibrilador_9094,desfibrilador,EMPRESA Banco Unicaja AVENIDA ANDALUCÍA (A la derecha del puesto de seguridad de la entrada),"AVENIDA DE ANDALUCÍA, 12",-4.430756,36.717348,133
@@ -224,6 +224,7 @@ desfibrilador_3224,desfibrilador,"BIBLIOTECA ""Francisco Guillén Robles"" Sta. 
 desfibrilador_12865,desfibrilador,ASOCIACIÓN DE VECINOS VICTORIANA CAPUCHINOS Y DE LA FUENTE,"PLAZA DEL PATROCINIO, 6",-4.418739,36.733395,90
 desfibrilador_14124,desfibrilador,METRO. Estación Atarazanas,"ALAMEDA PRINCIPAL, 18",-4.423421,36.717701,70
 desfibrilador_10364,desfibrilador,EMT Centro de Atención al Cliente -,"ALAMEDA PRINCIPAL, 47",-4.42465,36.716769,72
+desfibrilador_79856,desfibrilador,Asociación Deportiva Club Tenis de Mesa,"CALLE ALCALDE JOSÉ HERNÁNDEZ, 4",-4.420359,36.746182,91
 desfibrilador_14244,desfibrilador,Centro Servicios Sociales BAILEN-MIRAFLORES,"CALLE TEJARES, 50",-4.437393,36.728517,518
 desfibrilador_80457,desfibrilador,CEIP VICENTE ALEIXANDRE (CENTESIMAL),"CAMINO DE LA TÉRMICA, 25",-4.446893,36.688225,507
 desfibrilador_3965,desfibrilador,CULTURA CC María Victoria Atencia (conserjería),"CALLE OLLERÍAS, 34",-4.422476,36.725467,75
@@ -415,6 +416,7 @@ desfibrilador_3527,desfibrilador,UMA E.T.S.I. Informática y Telecomunicaciones 
 desfibrilador_3528,desfibrilador,"UMA E.T.S.I. Informática y Telecomunicaciones (Módulo 3, Pl. 0, Aula 401)","BULEVAR LOUIS PASTEUR, 35",-4.475938,36.715863,228
 desfibrilador_7028,desfibrilador,"UMA Aulario ""Rosa de Gálvez"" (Entrada bajo TV)","BULEVAR LOUIS PASTEUR, 35",-4.475607,36.714678,228
 desfibrilador_7130,desfibrilador,UMA COMPL. POLIDEPORTIVO. Planta baja del edificio,"BULEVAR LOUIS PASTEUR, 39",-4.480886,36.71635,228
+desfibrilador_81472,desfibrilador,Universidad Europea de Andalucía,"CALLE DE EOLO, 10",-4.474393,36.722788,237
 desfibrilador_14305,desfibrilador,BIBLIOTECA MUNICIPAL JOSE MARIA HINOJOSA,"CALLE MANUEL RIVADENEYRA, 8",-4.468069,36.725427,244
 desfibrilador_7005,desfibrilador,UMA Compl. Polideportivo (2ªPlanta Información),"BULEVAR LOUIS PASTEUR, 41",-4.480864,36.715828,228
 desfibrilador_12845,desfibrilador,CENTRO CIUDADANOS PARQUE EL OESTE (1ª planta),"CALLE REALENGA DE SAN LUIS, 11",-4.448559,36.693921,181
