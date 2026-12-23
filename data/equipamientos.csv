@@ -30,6 +30,7 @@ desfibrilador_10120,desfibrilador,ADMÓN CIUDAD DE LA JUSTICIA (Pasillo público
 desfibrilador_78291,desfibrilador,EMPRESA CDAD PROP EDIF EL ZEJEL,"CALLE ORSON WELLES, 26",-4.462672,36.722317,239
 desfibrilador_3625,desfibrilador,Centro Servicios Sociales Teatinos (entrada),"CALLE JUAN DE ROBLES, 38",-4.467446,36.720911,239
 desfibrilador_9804,desfibrilador,EMPRESA Mutua Universal (Entrada),"CALLE MARISMA, 29",-4.470673,36.712208,206
+desfibrilador_3200,desfibrilador,Bomberos Alameda- Teatinos  (Despacho de mando),"CALLE ISOLDA, 7",-4.470266,36.708981,206
 desfibrilador_3753,desfibrilador,Centro Innosocial Málaga ODS (Entrada a la izquierda),"CALLE MURO DE SAN JULIÁN, 33",-4.42077,36.723974,70
 desfibrilador_3921,desfibrilador,EDUCACIÓN CE Diocesana Virgen del Carmen (Hall entrada junto conserjería),"CALLE LAS NAVAS, 13",-4.43623,36.702307,159
 desfibrilador_14125,desfibrilador,METRO. Estación Guadalmedina,"CALLE ARMENGUAL DE LA MOTA, 2",-4.429083,36.717325,340
@@ -146,6 +147,7 @@ desfibrilador_8544,desfibrilador,EMPRESA GARUM MOTOR SL (junto despacho de jefe 
 desfibrilador_65524,desfibrilador,CP ILUSTRE COLEGIO OFICIAL DE VETERINARIOS DE MALAGA,"PASAJE ESPERANTO, 1",-4.434215,36.718926,133
 desfibrilador_12764,desfibrilador,CENTRO CIUDADANO PORTADA ALTA,"CALLE ARCHIDONA, 23",-4.453084,36.717281,131
 desfibrilador_3624,desfibrilador,Parking Andalucia (Dentro cabina control),"AVENIDA DE ANDALUCÍA, 4",-4.427966,36.717296,340
+desfibrilador_7867,desfibrilador,"TOTEM (Avda. Andalucía nº4, esquina El Corte Inglés con Hacienda)","AVENIDA DE ANDALUCÍA, 4",-4.427576,36.717174,340
 desfibrilador_3982,desfibrilador,METRO Estación La Unión. (Vestíbulo),"CALLE SANTA MARTA, 3",-4.440397,36.711171,140
 desfibrilador_3763,desfibrilador,OMAC  Centro(1ªplanta junto a los buzones),"PLAZA DE LA MERCED, 1",-4.417664,36.722853,70
 desfibrilador_7265,desfibrilador,"Centro Ciudadano María Zambrano (Hall, al lado de la escalera)","CALLE LAS MORERAS, 2",-4.41689,36.743777,92
@@ -380,6 +382,7 @@ desfibrilador_8713,desfibrilador,TOTEM (Plaza Malagueta),"PLAZA DE LA MALAGUETA,
 desfibrilador_3769,desfibrilador,OMAC  Churriana,"PLAZA DE LA INMACULADA, 11",-4.503155,36.669321,312
 desfibrilador_14285,desfibrilador,BIBLIOTECA MUNICIPAL ALBERTO JIMENEZ FRAUD,"CALLE DOCTOR GÁLVEZ MOLL, 15",-4.429003,36.739437,378
 desfibrilador_3217,desfibrilador,Policía Local Centro (Entrando a la derecha),"AVENIDA DE LA ROSALEDA, 19",-4.425358,36.724766,69
+desfibrilador_4141,desfibrilador,"UMA CIMES En la planta baja (dcha),cerca de la Sala de espera.","CALLE DEL MARQUÉS DE BECCARIA, 3",-4.472257,36.718039,228
 desfibrilador_7924,desfibrilador,CP Colegio Oficial de Enfermeía de Málaga (Entrada),"CALLE JUAN DE HERRERA, 38",-4.427868,36.726006,122
 desfibrilador_3949,desfibrilador,EDUCACIÓN CE Fundación Victoria (Recepción: Entrando a la derecha),"CALLE CONDE DE TENDILLA, 26",-4.41243,36.729968,517
 desfibrilador_8931,desfibrilador,"C. Deportivo Cerrado de Calderón (planta baja, frente a vestuario de niños)","CALLE LOS FLAMENCOS, 19",-4.384221,36.727228,35
@@ -411,8 +414,6 @@ desfibrilador_3522,desfibrilador,UMA Facultad de Derecho (Entrada),"BULEVAR LOUI
 desfibrilador_3525,desfibrilador,UMA Facultad de Medicina (Entrada),"BULEVAR LOUIS PASTEUR, 32",-4.474232,36.716966,228
 desfibrilador_3526,desfibrilador,UMA Facultad de Medicina (Conserjería),"BULEVAR LOUIS PASTEUR, 32",-4.474123,36.717057,228
 desfibrilador_65544,desfibrilador,UMA Servicios Sanitarios de PRL,"BULEVAR LOUIS PASTEUR, 32",-4.474232,36.716966,228
-desfibrilador_3200,desfibrilador,Bomberos Alameda- Teatinos  (Despacho de mando),"CALLE ISOLDA, 7",-4.470266,36.708981,206
-desfibrilador_4141,desfibrilador,"UMA CIMES En la planta baja (dcha),cerca de la Sala de espera.","CALLE DEL MARQUÉS DE BECCARIA, 3",-4.472257,36.718039,228
 desfibrilador_12845,desfibrilador,CENTRO CIUDADANOS PARQUE EL OESTE (1ª planta),"CALLE REALENGA DE SAN LUIS, 11",-4.448559,36.693921,181
 desfibrilador_81472,desfibrilador,Universidad Europea de Andalucía,"CALLE DE EOLO, 10",-4.474393,36.722788,237
 desfibrilador_3521,desfibrilador,UMA Facultades CC. De la Educación y Psicología (Conserjería),"BULEVAR LOUIS PASTEUR, 25",-4.469112,36.716776,228
